@@ -382,7 +382,29 @@ halaman 5
 
 ***
 halaman 6
+| Kategori Penerima Manfaat          | Deskripsi                                                                                                                              | Rentang Usia (Tahun)        | Jenjang Pendidikan                                  |
+| :--------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------- | :-------------------------------------------------- |
+| Anak Balita                        | Penerima manfaat yang belum atau tidak mengikuti sekolah formal.                                                                       | 1 s.d 5                     | -                                                   |
+| TK/PAUD/RA                         | Penerima manfaat yang sedang menempuh pendidikan jenjang taman kanak-kanak (TK) atau pendidikan usia dini (PAUD).                       | 4 s.d 6                     | Taman Kanak-kanak (TK) / PAUD                       |
+| Siswa SD/MI                        | Penerima manfaat yang sedang menempuh pendidikan jenjang sekolah dasar.                                                                | 7 s.d 12                    | Sekolah Dasar (SD)                                  |
+| Siswa SMP/MTs                      | Penerima manfaat yang sedang menempuh pendidikan jenjang sekolah menengah pertama.                                                     | 13 s.d 15                   | Sekolah Menengah Pertama (SMP)                      |
+| Siswa SMA/SMK/MA                   | Penerima manfaat yang sedang menempuh pendidikan jenjang sekolah menengah atas.                                                        | 16 s.d 18*                  | Sekolah Menengah Atas (SMA) / Kejuruan (SMK)        |
+| Siswa SLB                          | Penerima manfaat yang sedang menempuh pendidikan jenjang sekolah luar biasa.                                                           | Setingkat SD, SMP, dan SMA  | Sekolah Luar Biasa (SLB)                            |
+| Siswa Pendidikan Pelayanan Khusus | Penerima manfaat di daerah terpencil, masyarakat adat terpencil, daerah bencana, atau yang tidak mampu secara ekonomi.                 | -                           | Beragam (Formal, Non-Formal, Informal)              |
+| Siswa Pesantren (Santri)           | Penerima manfaat yang sedang menempuh jenjang pendidikan di pesantren.                                                                 | -                           | Pesantren                                           |
+| Siswa Sekolah Keagamaan            | Penerima manfaat yang sedang menempuh sekolah Keagamaan.                                                                               | -                           | Sekolah Keagamaan                                   |
 
 ***
 
 halaman 7
+
+BAB 2 KERANGKA PIKIR 
+2.1 Konsep Kegiatan 
+Memperhatikan angka kemiskinan nasional tahun 2024 yaitu 9,03 persen 
+sedangkan target RPJMN Teknokratik pada tahun 2029 sebesar 4,5-5,0, maka 
+diperlukan 11,3 juta jiwa yang harus dientaskan kemiskinannya sampai tahun 
+2029 untuk mengejar tingkat kemiskinan sebesar 5%. Program Makan Bergizi 
+Gratis menjadi solusi dengan harapan tingkat konsumsi pangan, kesehatan, serta 
+pendidikan membaik sehingga dapat meningkatkan produktivitas dan daya saing 
+pekerja, meningkatkan kesempatan kerja, mengurangi ketimpangan, kemiskinan, 
+dan pengangguran yang pada akhirnya dapat menurunkan tingkat kemiskinan. 
