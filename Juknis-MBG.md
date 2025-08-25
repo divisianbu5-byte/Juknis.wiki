@@ -331,3 +331,58 @@ upaya mewujudkan Generasi Emas 2045.
 
 ***
 halaman 4
+
+1.4 Sasaran 
+Sasaran Petunjuk Teknis ini adalah BGN dan seluruh pemangku kepentingan 
+yang terkait penyelenggaraan program MBG tahun 2025 di 5.000 SPPG (bulan 
+Januari-September 2025) yang tersebar di 38 provinsi di seluruh Indonesia. 
+ 
+ 
+1.5 Indikator Keberhasilan 
+Indikator keberhasilan Juknis ini adalah terlaksananya kegiatan di 5.000 SPPG 
+(bulan Januari-September 2025) dan terlayaninya 15-18 Juta Penerima Manfaat 
+sesuai dengan standar yang telah ditetapkan dalam Juknis ini. 
+ 
+1.6 Pengertian 
+Tabel 1. Pengertian
+
+| Istilah                                                      | Pengertian                                                                                                                                                                                                                             |
+| :----------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Badan Gizi Nasional                                          | Lembaga pemerintah yang berada di bawah dan bertanggung jawab kepada Presiden yang mempunyai tugas melaksanakan pemenuhan gizi nasional                                                                                                |
+| Satuan Pelayanan Pemenuhan Gizi (SPPG)                       | Satuan Pelayanan akan bertugas dan bertanggungjawab mengelola Makan Bergizi Gratis (MBG) yang selanjutnya disingkat menjadi SPPG, dan masing masing SPPG akan melayani kurang lebih 3.000 – 4.000 peserta didik dan non peserta didik (sesuai Perpres No.83 tahun 2024) |
+| Sarjana Penggerak Pembangunan Indonesia (SPPI)               | Lulusan Sarjana Penggerak Pembangunan Indonesia yang berkompeten dan diberi pembekalan menjadi kepala Satuan Pelayanan Pemenuhan Gizi (SPPG)                                                                                           |
+| Bantuan Pemerintah (Banper)                                  | Bantuan yang tidak memenuhi kriteria bantuan sosial yang diberikan oleh pemerintah kepada perorangan, kelompok masyarakat atau lembaga pemerintah/non pemerintah                                                                      |
+| Tata Kelola                                                  | Proses untuk membuat dan menegakkan aturan, kebijakan, dan regulasi. Tata kelola juga berkaitan dengan visi organisasi, dan menerjemahkan visi tersebut ke dalam kebijakan makanan secara efektif.                                      |
+| Tata Kelola dan Manajemen dalam Makan Bergizi Gratis         | Proses pengorganisasian, pelaksanaan, dan pengendalian program, termasuk pembagian peran, koordinasi, dan distribusi makanan secara efektif, Efisien dan Transparan                                                                     |
+| Keamanan Pangan                                              | Kondisi dan upaya yang diperlukan untuk mencegah Pangan dari kemungkinan cemaran biologis, kimia, dan benda lain yang dapat mengganggu, merugikan, dan membahayakan kesehatan manusia serta tidak bertentangan dengan agama, keyakinan, dan budaya masyarakat sehingga aman untuk dikonsumsi. |
+| Pengguna Anggaran (PA)                                       | Menteri/pimpinan lembaga yang bertanggungjawab atas pengelolaan anggaran pada kementerian/lembaga yang bersangkutan.                                                                                                                    |
+
+
+***
+halaman 5
+
+| Istilah                               | Kepanjangan/Definisi                                                                                                                                                                                                                             |
+| :------------------------------------ | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Kuasa Pengguna Anggaran (KPA)         | Pejabat yang memperoleh kuasa dari PA untuk melaksanakan sebagian kewenangan dan tanggung jawab penggunaan anggaran                                                                                                                               |
+| Pejabat Pembuat Komitmen (PPK)        | Pejabat yang diberi kewenangan oleh KPA untuk mengambil Keputusan dan/atau Tindakan yang dapat mengakibatkan pengeluaran atas beban pendapatan dan belanja negara                                                                                 |
+| Pejabat Penandatangan SPP (PPSPM)     | Pejabat yang diberi kewenangan oleh PA/KPA untuk melakukan pengujian atas permintaan pembayaran dan menerbitkan perintah pembayaran                                                                                                                |
+| Surat Perintah Membayar Langsung (SPM-LS) | Surat perintah pembayaran yang dilakukan langsung kepada Bendahara Pengeluaran/penerima hak lainnya atas dasar perjanjian kerja, surat keputusan, surat tugas atau surat perintah kerja lainnya                                                     |
+| Berita Acara Serah Terima (BAST)      | Berita Acara Serah Terima (BAST) adalah Berita Acara Serah Terima yang digunakan untuk mencatat transaksi jual beli, sewa menyewa, atau pemberian barang atau jasa secara sukarela.                                                               |
+| Sistem Pemantauan dan Evaluasi        | Mekanisme pemantauan dan pengawasan berkala untuk memastikan pelaksanaan sesuai rencana dan mengukur dampak serta keberhasilan program bagi penerima bantuan.                                                                                     |
+| Pemberian Makan Bergizi Gratis        | Program pemberian makan dengan menu lengkap serta memiliki kandungan gizi seimbang sesuai dengan anjuran kontribusi zat gizi terhadap kebutuhan gizi kelompok sasaran sekali makan baik makan pagi atau makan siang.                                |
+| Makan pagi                            | Menu makanan yang diberikan pada rentang waktu pukul 06.00 s.d 09.00 kepada kelompok sasaran yang memiliki kandungan gizi yang berkontribusi 20-25% Angka Kecukupan Gizi (AKG).                                                                   |
+| Makan siang                           | Makanan yang diberikan pada rentang waktu pukul 11.00 s.d 14.00 kepada kelompok sasaran yang memiliki kandungan gizi yang berkontribusi 30-35% AKG.                                                                                               |
+| Standar gizi                          | Acuan kecukupan gizi kelompok sasaran yang merujuk pada Peraturan Menteri Kesehatan Republik Indonesia Nomor 28 tahun 2019 tentang Angka Kecukupan Gizi yang Dianjurkan untuk Masyarakat Indonesia.                                                |
+| Penerima Bantuan                      | Pihak yang bekerja sama dengan BGN dan menerima Bantuan Pemerintah untuk melaksanakan kegiatan MBG.                                                                                                                                              |
+| Yayasan                               | Suatu Badan Hukum yang mempunyai maksud dan tujuan bersifat Sosial, keagamaan, pendidikan dan kemanusiaan, didirikan dengan memperhatikan persyaratan formal yang ditentukan dalam undang-undang.                                                   |
+| Penerima Manfaat                      | Masyarakat yang memenuhi syarat sebagai penerima manfaat dalam program Makan Bergizi Gratis yang ditetapkan oleh Penerima Bantuan.                                                                                                                 |
+| Ibu Hamil                             | Penerima Manfaat pemberian makan bergizi gratis fase kehamilan baik pada trimester 1, 2 atau 3.                                                                                                                                                  |
+| Ibu Menyusui                          | Penerima Manfaat pemberian makan bergizi gratis dalam kondisi menyusui anak dari usia 0 s.d 24 bulan.                                                                                                                                             |
+
+
+***
+halaman 6
+
+***
+
+halaman 7
