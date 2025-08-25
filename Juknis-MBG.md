@@ -399,6 +399,7 @@ halaman 6
 halaman 7
 
 BAB 2 KERANGKA PIKIR 
+
 2.1 Konsep Kegiatan 
 Memperhatikan angka kemiskinan nasional tahun 2024 yaitu 9,03 persen 
 sedangkan target RPJMN Teknokratik pada tahun 2029 sebesar 4,5-5,0, maka 
@@ -408,3 +409,115 @@ Gratis menjadi solusi dengan harapan tingkat konsumsi pangan, kesehatan, serta
 pendidikan membaik sehingga dapat meningkatkan produktivitas dan daya saing 
 pekerja, meningkatkan kesempatan kerja, mengurangi ketimpangan, kemiskinan, 
 dan pengangguran yang pada akhirnya dapat menurunkan tingkat kemiskinan. 
+
+Gambar 1. Kerangka Pikir Program
+Sumber: Bappenas dan Unicef (dilengkapi dengan BANPER dan program MBG).
+
+# Diagram Alur Program Bantuan Sosial
+
+## Untuk Semua Penduduk
+└── Bantuan Sosial dan Jaminan Sosial
+    ├── Memberikan Semua Layanan → **BANPER** (program MBG)
+    ├── Oleh Semua Masyarakat → **Pemberdayaan Ekonomi**
+    └── Kondisi bencana maupun bukan bencana → **Infrastruktur Dasar**
+    
+    └── ---
+        └── # Multiplier effect
+            ├── **Daya beli meningkat**
+            ├── **Kesehatan membantu**
+            ├── **Pendidikan membantu**
+            └── **Pangan membantu**
+            
+            └── ---
+                └── # Permintaan domestik meningkat
+                    ├── **Kesempatan kerja meningkat**
+                    ├── **Pertumbuhan tinggi & berkelanjutan**
+                    ├── **Kemiskinan berkurang**
+                    └── **Pengangguran berkurang**
+                    
+                    └── ---
+                        └── # Pedagogika
+                            └── **Produktivitas & daya saing pekerja meningkat**
+
+Pada tahun 2024 Strategi Ekosistem SPPG digambarkan dalam skema di bawah 
+ini, dimana dalam Peraturan Menteri Keuangan Nomor:132/PMK.05/2021 Tahun 
+2021 tentang perubahan kedua atas peraturan Menteri Keuangan 
+Nomor:168/PMK.05/2015 tentang Mekanisme Pelaksanaan Anggaraan Bantuan 
+Pemerintah pada kementerian negara/Lembaga. 
+Peran bank BUMN melalui KUR akan menambah kuatnya permodalan BUMDES 
+dan Koperasi Desa, oleh karena itu yayasan dalam pemenuhan bahan pokok 
+untuk MBG dapat berbelanja di Koperasi atau Bumdes. 
+
+***
+halaman 8
+
+Selain itu sirkulasi ekonomi desa (Circular Economy Village-CEV) menjadi 
+blueprint narasi ekonomi dan lingkungan ditingkat desa. Program MBG ini juga 
+diharapkan dapat menciptakan lapangan kerja baru di sektor pertanian, energi 
+terbarukan, logistik dan pengolahan makanan. Dampak program ini diharapkan 
+dapat menyelesaikan agenda besar negara dalam memperbaiki gizi anak-anak, 
+ibu hamil, ibu menyusui serta pengentasan kemiskinan ekstrim. 
+
+2.2 Strategi Pelaksanaan Kegiatan  
+
+Kegiatan program MBG dilakukan dengan melibatkan partisipasi pemangku 
+kepentingan  lintas sektor baik di tingkat pusat, provinsi, kabupaten/kota, 
+kecamatan, desa hingga  sekolah dan posyandu. Pada tingkat pusat, Badan Gizi 
+Nasional selaku  penanggungjawab kegiatan melibatkan Kementerian Pendidikan 
+Dasar dan Menengah, Kementerian Agama, Kementerian Kesehatan, Kementerian 
+Dalam Negeri, Kementerian Kependudukan dan Pembangunan Keluarga/BKKBN, 
+Kementerian Desa dan Pembangunan Daerah Tertinggal, Kementerian Kelautan 
+dan Perikanan, Kementerian Keuangan, Kementerian Perencanaan 
+Pembangunan Nasional/BAPPENAS, Kementerian Pertanian. Kementrian 
+Koperasi dan Kementrian UMKM. 
+
+Strategi pelaksanaan program MBG dilakukan dengan: 
+1. Mendirikan/membentuk 5.000 lokasi SPPG yang tersebar di  38 provinsi di 
+Indonesia pada Tahun 2025 secara bertahap. 
+2. Melakukan kolaborasi dengan instansi pemerintah dan kelembagaan lainnya 
+seperti TNI/POLRI dan Pihak Ketiga (Swasta, Yayasan, Organisasi 
+Masyarakat) dalam pendirian dan pengelolaan SPPG. 
+
+***
+halaman 9
+
+3. BGN melibatkan partisipasi pemangku kepentingan lintas sektor baik ditingkat 
+pusat maupun tingkat provinsi dan kabupaten/kota. SPPG berkoordinasi 
+dengan pemangku kepentingan ditingkat kecamatan/kelurahan/desa, sampai 
+kepada tingkat satuan pendidikan, Puskesmas dan Posyandu dalam radius 
+maksimal 6 km dan/atau waktu tempuh 20 menit dari SPPG. 
+4. Memastikan ketersediaan pasokan bahan pangan dengan melibatkan 
+segenap unsur-unsur yang memproduksi bahan pangan seperti koperasi 
+pertanian, peternakan, nelayan dan lain-lain. 
+Alur koordinasi BGN lintas sektor dalam pelaksanaan program MBG dijabarkan 
+sebagaimana pada Gambar 3 di bawah ini: 
+
+gambar 3. Alur Koordinasi Program MBG 
+
+# Koordinasi BGN Lintas Sektor
+
+## Tingkat PUSAT
+**Kementerian/Lembaga**
+│
+└── **BGN Kementes**
+
+---
+
+## Tingkat PROVINSI DAN KABUPATEN/KOTA
+**Pemda/Dinas**
+│
+├── Kantor Pelayanan BGN
+│
+├── Satuan Pelayanan BGN
+│
+└── Kementes
+
+---
+
+## Tingkat KECAMATAN/DESA
+├── posyandu
+├── KOPERASI
+├── BUNDES
+├── SEKOLAH
+├── MADRASAH
+└── PUSKESMAS
