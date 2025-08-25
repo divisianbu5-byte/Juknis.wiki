@@ -1,0 +1,333 @@
+# DAFTAR ISI
+
+DAFTAR ISI ............................................................................................................... ii ---> halaman
+
+DAFTAR GAMBAR .................................................................................................. iii 
+
+DAFTAR TABEL....................................................................................................... iv 
+
+DAFTAR LAMPIRAN ................................................................................................. v 
+
+BAB 1 PENDAHULUAN ........................................................................................................ 1 
+
+1.1 Latar Belakang .................................................................................................................... 1 
+
+1.2 Dasar Hukum Penyelenggaraan Bantuan Pemerintah .......................................... 2 
+
+1.3 Tujuan Penyusunan Petunjuk Teknis .................................................................... 3 
+
+1.4 Sasaran ................................................................................................................ 4 
+
+1.5 Indikator Keberhasilan .......................................................................................... 4 
+
+1.6 Pengertian ............................................................................................................ 4 
+
+BAB 2 KERANGKA PIKIR .................................................................................................... 7 
+
+2.1 Konsep Kegiatan ................................................................................................................ 7 
+
+2.2 Strategi Pelaksanaan Kegiatan ........................................................................................ 8 
+
+BAB 3 PERSYARATAN DAN TAHAPAN PELAKSANAAN BANTUAN PEMERINTAH MELALUI KEGIATAN PROGRAM MBG  .............................. 10 
+
+3.1 Persyaratan Penetapan Lokasi, Penerima Bantuan, dan Penerima Manfaat ........ 10 
+
+3.1.1  Persyaratan Lokal Provinsi dan Kabupaten/Kota ............................................................... 10 
+
+3.1.2 Persyaratan Penerima bantuan Pemerintah ........................................................... 10 
+
+3.1.3 Penerima Manfaat ................................................................................................ 10 
+
+3.1.4 Bentuk Bantuan Pemerintah ................................................................................ 12 
+
+3.1.5 Alokasi Anggaran dan Rincian Julmah Bantuan Pemerintah .............................. 12 
+
+3.1.6 Rincian Total Anggaran Bantuan Pemerintah menurut jenis penerima bantuan program MBG ....................................................................................................... 13
+ 
+3.2 Tahapan Penetapan Calon Penerima Bantuan ................................................. 14 
+
+3.3 Alur Proses Penetapan CPB dan Pemberian Bantuan Pemerintah (Banper) ...... 14 
+
+3.4 Komponen Kegiatan ............................................................................................ 17  
+
+3.5 Persyaratan dan Mekanisme Pemberian MBG .................................................. 20 
+
+3.6 Tata Kelola Bantuan Pemerintah ......................................................................... 23 
+
+3.6.1  Pemberi Bantuan Pemerintah ................................................................................................. 23 
+
+3.6.2 Penggunaan Dan Bantuan Pemerintah .................................................................. 23 
+
+3.6.3 Pertanggungjawaban Bantuan Pemerintah ......................................................... 23 
+
+3.6.4 Ketentuan Perpajakan ......................................................................................... 24 
+
+BAB 4 PELAKSANAAN MAKAN BERGIZI GRATIS ................................................... 25 
+
+4.1  Penyiapan Dapur SPPG ................................................................................... 25 
+
+4.1.1  Dapur SPPG BGN ................................................................................................. 25 
+
+4.1.2 Dapur SPPG Mandiri Standar BGN ...................................................................... 26 
+
+4.1.3  Dapur SPPG Mandiri Bangunan Bangunan Sudah Berdiri ....................................... 26 
+
+4.1.4  Dapur SPPG Khusus ................................................................................................. 27
+
+4.2  Verifikasi SPPG ...................................................................................................... 27 
+
+4.3 Penerima Bantuan (Yayasan) ................................................................... 28 
+
+4.4 SPPI Sebagai Kepala SPPG ..................................................................... 29 
+
+4.5 Penerima Manfaat ..................................................................................... 30 
+
+4.6 Perjanjian Kerjasama ................................................................................ 31 
+
+4.7 Proposal (Bahan Baku, Operasional, dan Sewa) ...................................... 32 
+
+4.8 Mekanisme Pencairan............................................................................... 34 
+
+4.9 Pelaksanaan Operasional Dapur .............................................................. 34 
+
+4.9.1 Organisasi dan Tugas .............................................................................................. 34 
+
+4.9.2   Belanja Bahan .......................................................................................................... 39 
+
+4.9.3   Operasional ........................................................................................................ 40 
+
+4.10 Larangan dan Sanksi ................................................................................ 47 
+
+4.10.1 Larangan Penerima Bantuan .......................................................... 47 
+
+4.10.2 Sanksi ............................................................................................. 48 
+
+BAB 5 ORGANISASI TATA KERJA ................................................................................ 49 
+
+5.1 Organisasi ......................................................................................................................... 49 
+
+5.2 Tata Kerja .......................................................................................................................... 49 
+
+5.2.1 Tingkat Pusat .............................................................................................................................. 49 
+
+5.2.2  Tingkat Kabupaten/Kota/Kecamatan/Desa ................................................................ 49 
+
+5.2.3 Tingkat Satuan Pendidikan .................................................................................. 49 
+
+BAB 6 PEMANTAUAN, EVALUASI DAN PELAPORAN ............................................. 50 
+
+6.1 Pemantauan ......................................................................................................... 50 
+
+6.2 Evaluasi .................................................................................................... 50 
+
+6.3 Pelaporan .................................................................................................. 50 
+
+BAB 7 PENUTUP ................................................................................................................ 51
+***
+
+
+# DAFTAR GAMBAR 
+ 
+
+Gambar 1. Kerangka Pikir Program............................................................................ 7 
+
+Gambar 2. Strategi Ekosistem SPPG ........................................................................ 8 
+
+Gambar 3. Alur Koordinasi Program MBG ................................................................. 9 
+
+Gambar  4. Skema Model Distribusi Paket MBG Untuk Ibu Hamil, Ibu Menyusui dan Anak Balita..................................................................................................................12
+ 
+Gambar 5. Skema Tahapan Seleksi CPB..................................................................14 
+
+Gambar 6. Alur Proses Pemberian Banper (Bagian 1/2) ..........................................16 
+
+Gambar 7. Alur Proses Pemberian Banper (Bagian 2/2) .......................................... 17 
+
+Gambar 8. Langkah Penyusunan Menu MBG ..........................................................19 
+
+Gambar 9. Lima Kunci Keamanan Pangan WHO .....................................................21 
+
+Gambar 10. Mekanisme Alur Penyiapan dan Penyaluran MBG ...............................22 
+
+Gambar 11. Struktur Pengorganisasian Pekerja SPPG ............................................35 
+
+Gambar 12 Standar makanan ibu hamil dan menyusui untuk makan siang ..............43 
+
+Gambar 13 Standar makanan balita untuk makan siang ...........................................43 
+
+Gambar 14 Standar makanan siswa PAUD/TK/RA sederajat untuk makan siang ....44 
+
+Gambar 15 Standar makanan siswa SD/MI sederajat kelas 1-3 untuk makan siang 44 
+
+Gambar 16 Standar makanan siswa SD/MI sederajat kelas 4-6 untuk makan siang 45 
+
+Gambar 17 Standar makanan siswa SMP/MTS sederajat untuk makan siang .........45 
+
+Gambar 18 Standar makanan siswa SMA/MA sederajat untuk makan siang ...........46 
+
+***
+# DAFTAR TABEL 
+
+Tabel 1. Pengertian ......................................................................................................  3 
+
+Tabel 2. Rincian Anggaran Bantuan Pemerintah .........................................................  13 
+
+Tabel 3. Rujukan Angka Kecukupan Gizi Harian .................................................... ..... 18 
+
+Tabel 4. Standar Gizi MBG............................................................................................. 42
+
+***
+# DAFTAR LAMPIRAN 
+
+Lampiran 1. Format Usulan Calon Penerima Bantuan ................................................................ 53 
+
+Lampiran  2. Persyaratan Teknis dan Gambar Teknis ......................................................... 58 
+
+Lampiran  3. Konfigurasi Alat Dapur dan Spesifikasi Teknis................................................ 92 
+
+Lampiran  4. Konfigurasi dan Spesifikasi Teknis Sarana dan Prasarana ............................. 105 
+
+Lampiran  5. Spesifikasi Seragam Relawan ........................................................................ 108 
+
+Lampiran  6. Kendaraan 2 Unit (sewa) Spesifikasi .............................................................. 109 
+
+Lampiran  7. Administrasi Berupa Data Isian ...................................................................... 113 
+
+Lampiran  8. Formulir Data Isian Verifikasi dan Validasi ...................................................... 119 
+
+Lampiran 9. Timeline Operasional SPPG ............................................................................ 121 
+
+Lampiran 10. Proposal ........................................................................................................ 122  
+
+Lampiran 11. Perjanjian Kerja Sama (PKS) ........................................................................ 127 
+
+Lampiran 12. Indeks Kemahalan Wilayah ........................................................................... 132  
+
+Lampiran 13. Cara Penggunaan Gas Yang Baik dan Benar................................................ 135 
+
+Lampiran 14. Template Laporan Pelaksanaan SPPG ......................................................... 148 
+
+Lampiran 15. Format Surat Keputusan Penerima Bantuan ................................................. 150 
+
+Lampiran 16. Format Kuitansi Penerima Dana Banper ....................................................... 152 
+
+Lampiran 17. Nota Pesanan Bahan Makanan ..................................................................... 153 
+
+Lampiran 18. Format Pemeriksaan Bahan Makanan........................................................... 154 
+
+Lampiran 19. Format Pemeriksaan Makanan ...................................................................... 155 
+
+Lampiran 20. Flow Pembuatan Virtual Account Pada SPPG  .............................................. 156 
+
+Lampiran 21. Flow dan Mekanisme Penggunaan Virtual Account Pada SPPG ................... 157 
+
+Lampiran 22. Surat Perjanjian Kerjasama ........................................................................... 158 
+
+Lampiran 23. Perhitungan Harga Satuan Distribusi Oleh Tim Pendamping (TPK)/Kader .... 159 
+
+Lampiran 24. Surat Pernyataan Penolakan Program MBG ................................................. 160 
+
+Lampiran 25. BPJS Asuransi Kecelakaan Kerja Relawan ................................................161 
+
+Lampiran 26. Laporan Keuangan SPPG ............................................................................. 170 
+***
+halaman 1
+LAMPIRAN : 
+KEPUTUSAN DEPUTI BIDANG PENYEDIAAN DAN PENYALURAN NOMOR  1 TAHUN 2025 TENTANG PERUBAHAN ATAS PETUNJUK TEKNIS PENYELENGGARAAN BANTUAN PEMERINTAH UNTUK PROGRAM MAKAN BERGIZI GRATIS TAHUN ANGGARAN 2025
+
+# BAB 1 PENDAHULUAN
+
+1.1 Latar Belakang 
+
+Pengembangan Sumber Daya Manusia (SDM) berkualitas sangat penting bagi visi Indonesia menjadi negara maju pada tahun 2045, yang sering disebut sebagai Indonesia Emas 2045. SDM yang berkualitas adalah pondasi kemajuan bangsa. Kualitas SDM tidak  hanya diukur dari kapasitas intelektual dan keterampilan, tetapi juga dari kesehatan fisik dan mental individu, yang semuanya dipengaruhi oleh pola makan dan status gizi. Oleh karena itu, sangat penting untuk memastikan bahwa seluruh warga negara, terutama anak-anak, memiliki akses terhadap gizi yang baik untuk mendukung pertumbuhan dan perkembangan kognitif mereka, yang pada akhirnya akan menciptakan masyarakat yang lebih sehat dan produktif. Gizi memainkan peran langsung dalam membentuk kualitas SDM. Gizi yang cukup memungkinkan individu mencapai potensi penuh dalam hal belajar, berprestasi, dan berkontribusi kepada masyarakat. Penelitian menunjukkan bahwa anak-anak dengan gizi yang optimal lebih mampu berkonsentrasi, menyimpan informasi, dan berprestasi di bidang akademik. Sebaliknya, malnutrisi memiliki dampak jangka panjang yang merugikan terhadap perkembangan kognitif, kesehatan, dan produktivitas ekonomi. Kementerian Kesehatan Indonesia secara konsisten menekankan pentingnya menangani masalah malnutrisi melalui berbagai inisiatif, seperti yang terlihat dalam laporan tentang gizi anak, khususnya yang berfokus pada penurunan stunting dan pencegahan anemia. Memastikan akses terhadap makanan bergizi bagi ibu hamil dan anak-anak adalah salah satu cara efektif untuk meningkatkan kesehatan. Ketika anak-anak menerima gizi yang tepat sejak dini, mereka akan mendapatkan manfaat jangka panjang seperti perkembangan otak yang lebih baik, fungsi sistem kekebalan yang lebih kuat, dan harapan hidup yang lebih tinggi. Gizi yang baik tidak hanya
+
+***
+halaman 2
+
+menguntungkan individu, tetapi juga mempercepat pertumbuhan ekonomi suatu 
+negara. Gizi yang baik dapat meningkatkan kualitas kelahiran dan 
+mempromosikan pertumbuhan anak yang sehat secara langsung menghasilkan 
+generasi yang cerdas, aktif, dan produktif. Selain itu, mengatasi ketidakamanan 
+pangan dan malnutrisi berkontribusi pada terciptanya peluang  ekonomi yang lebih 
+adil dengan meningkatkan lapangan kerja dan mendorong wirausaha lokal, 
+terutama melalui usaha mikro, kecil, dan menengah (UMKM). Kebijakan ekonomi 
+yang bertujuan untuk memberantas kemiskinan ekstrem dan mengurangi 
+ketimpangan semakin diperkuat dengan mempromosikan akses makanan bergizi 
+sebagai bagian dari program kesejahteraan sosial yang lebih luas. 
+Pemenuhan gizi secara nasional di Indonesia saat ini masih menjadi masalah 
+yang serius, karena meskipun telah mencapai kemajuan ekonomi dan 
+kesejahteraan namun Indonesia masih menghadapi masalah triple burden of 
+malnutrition (gizi kurang, gizi lebih dan defisiensi gizi mikro) sesuai hasil Riset 
+Kesehatan Dasar 2018 (Riskesdas, 2018). 
+Tingginya angka stunting dan gizi buruk di Indonesia menunjukkan bahwa jutaan 
+anak Indonesia masih mengalami hambatan dalam pertumbuhan fisik dan 
+perkembangan kognitifnya. Hal ini menggambarkan adanya masalah pemerataan 
+gizi atau ketidakmerataan akses terhadap makanan bergizi di Indonesia. 
+Disamping itu, di Indonesia juga terdapat daerah-daerah yang rentan terhadap 
+masalah rawan pangan yang mempengaruhi akses, ketersediaan, dan kualitas 
+pangan, yang berdampak langsung pada status gizi masyarakat. 
+Badan Gizi Nasional (BGN) yang dibentuk melalui Perpres nomor 83 tahun 2024 
+mempunyai tugas dalam pemenuhan gizi nasional, untuk itu dalam rangka 
+pembangunan sumber daya manusia berkualitas menuju Generasi Emas 2045, 
+BGN meluncurkan Program Makan Bergizi Gratis (MBG) sebagai salah satu 
+upaya untuk meningkatkan status gizi masyarakat dan meningkatkan perilaku 
+peserta didik, ibu hamil, ibu menyusui dan anak usia balita menuju pola makan 
+gizi seimbang. 
+Program MBG 2025 akan mulai dilaksanakan pada awal bulan Januari sampai 
+dengan akhir Desember yang pelaksanaannya dilakukan secara bertahap 
+mengikuti kesiapan SPPG yang tersebar diseluruh 38 provinsi di Indonesia. 
+Dalam rangka memperlancar pelaksanaan kegiatan, diperlukan Petunjuk Teknis 
+Penyelenggaraan Bantuan Pemerintah untuk Program Makan Bergizi Gratis 
+Tahun Anggaran 2025 yang digunakan  sebagai pedoman bagi pelaksana pusat 
+dan daerah sehingga dalam pelaksanaannya tidak mengalami kendala. 
+1.2 Dasar Hukum Penyelenggaraan Bantuan Pemerintah 
+Dasar Hukum penyelenggaraan Bantuan Pemerintah dalam kegiatan Program 
+MBG adalah:
+
+***
+halaman 3
+
+1. Undang-Undang Nomor 18 Tahun 2012 tentang Pangan (Lembaran 
+Negara Republik lndonesia Tahun 2012 Nomor 227, Tambahan Lembaran 
+Negara Republik lndonesia Nomor 5360) sebagaimana telah beberapa 
+kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang 
+Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 
+Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (Lembaran 
+Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran 
+Negara Republik Indonesia Nomor 6856);  
+2. Peraturan Pemerintah Nomor 17 Tahun 2015 tentang Ketahanan Pangan 
+dan Gizi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 60, 
+Tambahan Lembaran Negara Republik Indonesia Nomor 5680);  
+3. Peraturan Presiden Nomor 83 Tahun 2024 tentang Badan Gizi Nasional 
+(Lembaran Negara Republik Indonesia Tahun 2024 Nomor 173);  
+4. Peraturan Menteri Keuangan Nomor 168/ PMK.05/2015 tentang 
+Mekanisme Pelaksanaan Anggaran Bantuan Pemerintah pada 
+Kementerian/Lembaga (Berita Negara Republik Indonesia Tahun 2015 
+Nomor 1340) sebagaimana telah diubah dengan Peraturan Menteri 
+Keuangan Nomor 173/PMK.05/2016 tentang Perubahan atas Peraturan 
+Menteri Keuangan Nomor 168/ PMK.05/2015 tentang Mekanisme 
+Pelaksanaan Anggaran Bantuan Pemerintah pada Kementerian/Lembaga 
+(Berita Negara Republik Indonesia Tahun 2016 Nomor 1745);  
+5. Peraturan Badan Gizi Nasional Nomor 1 Tahun 2024 tentang Organisasi 
+dan Tata Kerja Badan Gizi Nasional (Berita Negara Republik Indonesia 
+Tahun 2024 Nomor 625);  
+6. Peraturan Badan Gizi Nasional Nomor 2 Tahun 2024 tentang Organisasi 
+dan Tata Kerja Kantor Pelayanan Gizi (Berita Negara Republik Indonesia 
+Tahun 2024 Nomor 626). 
+7. Peraturan Badan Gizi Nasional Nomor 6 Tahun 2024 tentang Pedoman 
+Umum Bantuan Pemerintah Badan Gizi Nasional.  
+1.3 Tujuan Penyusunan Petunjuk Teknis 
+Tujuan penyusunan Petunjuk Teknis Bantuan Pemerintah Program MBG antara 
+lain sebagai pedoman bagi Badan Gizi Nasional dalam: 
+1. Pengelolaan bantuan pemerintah  
+2. Penyelenggaraan bantuan pemerintah  
+3. Pertanggungjawaban bantuan pemerintah  
+4. Monitoring dan evaluasi bantuan pemerintah  
+5. Pengawasan bantuan pemerintah  
+Selain itu, Petunjuk Teknis ini disusun untuk memberikan acuan kepada seluruh 
+pemangku kepentingan yang terkait dalam program  MBG di 5.000 SPPG pada 
+tahun 2025 yang tersebar di 38 provinsi di seluruh Indonesia untuk mendukung 
+upaya mewujudkan Generasi Emas 2045. 
+
+***
+halaman 4
