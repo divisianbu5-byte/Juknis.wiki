@@ -1197,3 +1197,88 @@ diberikan pada komunitas masyarakat seperti Kader Institusi.
 
 ***
 halaman 20
+
+Masyarakat Pedesaan (IMP) pemenuhan gizi keluarga/kader Bina 
+Keluarga Balita (BKB)/Tim Pendamping Keluarga (TPK), Pos 
+Pelayanan Terpadu (Posyandu) dan Tim Pendamping Pemberdayaan 
+Kesejahteraan Keluarga (TP-PKK), disamping itu juga pendampingan 
+dari unsur komunitas, swasta dan perguruan tinggi;  
+2) Pemberdayaan pelaku usaha lokal, BUMD/UMKM/BUMDES/Koperasi 
+dan usaha perorangan sebagai penyedia bahan pangan lokal dalam 
+mendukung program makan bergizi. 
+d. Peran Pemerintah Daerah 
+1) Pemerintah daerah dapat berperan aktif dalam memberikan usulan 
+terkait dengan rencana indikatif lokasi SPPG sesuai standar kebutuhan, 
+rencana tata ruang wilayah, kondisi geografis, aksesbilitas dan wilayah 
+berbasis daerah tertinggal, terdepan, terluar (3T); 
+2) Pemerintah daerah dapat mengalokasikan anggaran melalui APBD 
+provinsi 
+atau kabupaten/kota untuk mendukung percepatan 
+penyediaan infrastruktur SPPG diwilayahnya termasuk pemberian izin 
+bangunan; 
+3) Pemerintah daerah melalui organisasi perangkat daerah yang 
+membidangi urusan gizi memberikan dukungan fasilitasi pendataan 
+kelompok sasaran pemenuhan gizi dan pelaksanaan distribusi MBG; 
+9. Koordinasi, Pembinaan dan Pendampingan 
+a. Koordinasi kegiatan teknis program MBG ditingkat pusat dan ditingkat 
+kabupaten/kota dilakukan oleh Badan Gizi Nasional sesuai dengan 
+bidangnya masing-masing,  sedangkan tingkat kecamatan/desa 
+oleh SPPG. 
+b. Pembinaan dan pendampingan terhadap SPPG dilakukan oleh Badan 
+Gizi Nasional sesuai dengan bidangnya masing- masing. 
+c. Pendampingan terhadap sekolah penerima bantuan dilakukan oleh 
+Tim SPPG. 
+10. Monitoring dan Evaluasi 
+Monitoring dilakukan untuk mengetahui progres pelaksanaan 
+kegiatan dan kendala yang ditemui untuk perbaikan selanjutnya. 
+Evaluasi kegiatan dilakukan secara kualitatif melalui kunjungan 
+lapang maupun diskusi dengan pihak terkait dan penerima bantuan 
+oleh BGN sesuai bidangnya masing-masing secara luring dan/atau 
+daring. 
+3.5 Persyaratan dan Mekanisme Pemberian MBG 
+1. Persyaratan 
+Persyaratan MBG yang diberikan kepada siswa adalah 
+berdasarkan: 
+a. Terdiri dari menu lengkap dengan mengacu pada prinsip gizi 
+seimbang dan diperuntukkan mengganti salah satu waktu
+
+
+***
+halaman 21
+
+makan utama, yaitu makan pagi atau makan siang; 
+b. Menu lengkap MBG gizi seimbang sesuai ketetapan 
+Kementerian Kesehatan terdiri dari makanan pokok, sayuran, 
+lauk pauk dan buah; 
+c. Memenuhi angka kecukupan gizi harian sesuai umur kelompok 
+sasaran, 20-25% untuk makan pagi, atau 30-35% untuk makan 
+siang; 
+d. Paket menu MBG disajikan untuk 1 kali makan. 
+e. Terjamin mutu dan keamanan pangan (mengikuti penerapan  5 
+(lima) kunci keamanan pangan. 
+Gambar 9. Lima Kunci Keamanan Pangan WHO
+
+┌─────────────────┐  ┌─────────────────┐
+│       🌡️        │  │       💧        │
+│   KUNCI 1       │  │   KUNCI 2       │
+│  Jagalah pangan │  │ Gunakan air dan │
+│ pada suhu aman  │  │ bahan baku yang │
+│                 │  │     aman        │
+└─────────────────┘  └─────────────────┘
+
+┌─────────────────┐  ┌─────────────────┐
+│       🧼        │  │       🍳        │
+│   KUNCI 3       │  │   KUNCI 4       │
+│   Jagalah       │  │   Masaklah      │
+│  kebersihan     │  │ dengan benar    │
+│                 │  │                 │
+└─────────────────┘  └─────────────────┘
+
+         ┌─────────────────┐
+         │       🥘        │
+         │   KUNCI 5       │
+         │   Pisahkan      │
+         │ pangan mentah   │
+         │ dari pangan     │
+         │    matang       │
+         └─────────────────┘
