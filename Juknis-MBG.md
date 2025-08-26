@@ -917,77 +917,44 @@ halaman 15
 Gambar 6. Alur Proses Pemberian Banper (Bagian 1/2)
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Timeline Aktivitas Proyek</h1>
-<h2>Jadwal Pelaksanaan dan Penanggung Jawab</h2>
-<h2>📊 <strong>Gantt Chart Aktivitas</strong></h2>
-<p>| No | Aktivitas | PA | KPA | PPK | Pelaksanaan ||||||| Partisipasi | Output | Keterangan |
-|----|-----------|----|----|-----|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-|    |           |    |    |     | <strong>Persiapan Bantuan</strong> | <strong>PPSP</strong> | <strong>Bimdinlat Penguatan</strong> | <strong>Kepala SPPG</strong> |     |     |     |     |
-| 1 | Menetapkan Identifikasi dan Seleksi Calon Pelaksana Bantuan (CPB) | | | ████ | | | | | Penyusunan Criteria/input tersedia sesuai kebutuhan dan PKS | Daftar CPB | |
-| 2 | Melaksanakan Seleksi CPB | | ████ | | | | | | Pedoman Umum Penyusunan Calon Penerima Bantuan | CPB yang memenuhi kriteria dan persyaratan | |
-| 3 | Menerbitkan SK Pelaksana Bantuan | | | ████ | | | | | | SK Pelaksana Bantuan | |
-| 4 | Mengesahkan SK Pelaksana Bantuan | | | ████████ | | | | | | SK Pelaksana Bantuan yang telah disahkan | |
-| 5 | Menerima SK Penetapan | | | | ████ | | | | | | |
-| 6 | Melakukan Penandatangan PKS | | | ████████ | | | | | PKS | | |
-| 7 | Menerima penguatan kemampuan Pelaksana | | | ████ | | | | | PKS. Kuisioner yang diperintahkan serta dari PA | | |
-| 8 | Melakukan penguatan kemampuan | | | ████ | | | | | Jadwal | Penyelesaian yang sesuai dengan PPK | |
-| 9 | Memberikan SPP | | | ████ | | | | | | | |
-| 10 | Memberikan SPM | | | | | | | | SPP. PKS diperintahkan untuk memberikan yang sesuai dari PPK serta PB | | SPM dan L.S |
-| 11 | Mengecek penyimpan Umum Bantuan | | | | ████ | | | | | Dana Masuk Rekening | |</p>
-<hr>
-<h2>📋 <strong>Detail Aktivitas dan Penanggung Jawab</strong></h2>
-<h3>🎯 <strong>Tahap Persiapan dan Seleksi</strong></h3>
+<!--StartFragment--><html><head></head><body><h1>Tabel Aktivitas Pelaksanaan Program</h1>
+<h2>📊 Matriks Penanggung Jawab dan Output Kegiatan</h2>
 
-Aktivitas | Penanggung Jawab | Output | Keterangan
--- | -- | -- | --
-Menetapkan Identifikasi dan Seleksi CPB | PPK | Daftar CPB | Penyusunan kriteria/input sesuai kebutuhan dan PKS
-Melaksanakan Seleksi CPB | KPA | CPB yang memenuhi kriteria | Pedoman Umum Penyusunan Calon Penerima Bantuan
-Menerbitkan SK Pelaksana Bantuan | PPK | SK Pelaksana Bantuan | -
-Mengesahkan SK Pelaksana Bantuan | PPK | SK Pelaksana Bantuan yang telah disahkan | -
+No | Aktivitas | Pelaksanaan |   |   |   |   |   |   | Partisipasi/peran | Output | Keterangan
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+  |   | PA | KPA | PPK | Penerima Bantuan | PPSP | Bendahara Pengeluaran | Kepala SPPG |   |   |  
 
 
 <hr>
-<h2>🔄 <strong>Alur Proses Utama</strong></h2>
-<pre><code>Identifikasi CPB → Seleksi CPB → Penerbitan SK → Pengesahan SK → 
-Penerimaan SK → Penandatanganan PKS → Penguatan Kemampuan → 
-SPP → SPM → Pencairan Dana
-</code></pre>
-<hr>
-<h2>📈 <strong>Timeline Visual</strong></h2>
-<pre><code>Bulan 1: ████████ (Seleksi dan Penetapan)
-         │
-         ├─ Identifikasi CPB
-         ├─ Seleksi CPB  
-         └─ Penerbitan &amp; Pengesahan SK
-
-Bulan 2: ████████ (PKS dan Penguatan)
-         │
-         ├─ Penandatanganan PKS
-         └─ Penguatan Kemampuan
-
-Bulan 3: ████████ (Pencairan)
-         │
-         ├─ Proses SPP/SPM
-         └─ Pencairan Dana
-</code></pre>
-<hr>
-<h2>✅ <strong>Dokumen Output Utama</strong></h2>
+<h2>📈 Alur Tahapan</h2>
+<h3><strong>Tahap 1: PERSIAPAN</strong></h3>
 <ol>
-<li><strong>Daftar CPB</strong> - Hasil identifikasi dan seleksi</li>
-<li><strong>SK Pelaksana Bantuan</strong> - Penetapan resmi pelaksana</li>
-<li><strong>PKS (Perjanjian Kerja Sama)</strong> - Kontrak pelaksanaan</li>
-<li><strong>SPM dan L.S</strong> - Surat Perintah Membayar dan Lampiran</li>
-<li><strong>Konfirmasi Dana</strong> - Verifikasi dana masuk rekening</li>
+<li><strong>Identifikasi CPB</strong> → PPK melakukan identifikasi dan penetapan CPB</li>
+<li><strong>Seleksi CPB</strong> → PPK melakukan seleksi berdasarkan kriteria</li>
+</ol>
+<h3><strong>Tahap 2: PELAKSANAAN</strong></h3>
+<ol start="3">
+<li><strong>Penerbitan SK</strong> → PPK menerbitkan SK Pelaksana Bantuan</li>
+<li><strong>Penyerahan SK</strong> → PPK menyerahkan SK kepada penerima bantuan</li>
+<li><strong>Penerimaan SK</strong> → Penerima bantuan menerima SK penetapan</li>
+<li><strong>PKS</strong> → PPK melakukan pendampingan Perjanjian Kerja Sama</li>
+<li><strong>Rekening</strong> → PPK menerima pengusulan pembuatan rekening</li>
+<li><strong>Pemindahbukuan</strong> → PPK melakukan pemindahbukuan</li>
+</ol>
+<h3><strong>Tahap 3: MONITORING</strong></h3>
+<ol start="9">
+<li><strong>SPP</strong> → Penerima bantuan membuat SPP</li>
+<li><strong>SPM</strong> → Penerima bantuan membuat SPM</li>
+<li><strong>Transfer Dana</strong> → PPSP menerima penyaluran dana ke rekening</li>
 </ol>
 <hr>
-<h2>📝 <strong>Catatan Penting</strong></h2>
-<blockquote>
-<p><strong>SPP</strong> = Surat Permintaan Pembayaran<br>
-<strong>SPM</strong> = Surat Perintah Membayar<br>
-<strong>L.S</strong> = Lampiran Surat<br>
-<strong>PKS</strong> = Perjanjian Kerja Sama<br>
-<strong>SPPG</strong> = Sistem Penyediaan Pangan Gizi</p>
-</blockquote></body></html><!--EndFragment-->
+<h2>⚠️ Catatan Penting</h2>
+<ul>
+<li><strong>PPK</strong> memiliki peran sentral dalam sebagian besar aktivitas</li>
+<li><strong>Penerima Bantuan</strong> aktif di tahap akhir (SPP/SPM)</li>
+<li><strong>PPSP</strong> bertanggung jawab atas penyaluran dana</li>
+<li>Setiap tahap memiliki output yang spesifik dan terukur</li>
+</ul></body></html><!--EndFragment-->
 </body>
 </html>
 
@@ -998,37 +965,60 @@ halaman 16
 Gambar 7. Alur Proses Pemberian Banper (Bagian 2/2)
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Timeline Aktivitas Pelaksanaan Proyek</h1>
-<h2>Jadwal Pelaksanaan dan Penanggung Jawab</h2>
-<h2>📊 <strong>Gantt Chart Aktivitas</strong></h2>
-<p>| No | Aktivitas | PA | KPA | PPK | Pelaksanaan ||||||| Perlengkapan | Output | Keterangan |
-|----|-----------|----|----|-----|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-|    |           |    |    |     | <strong>Penerima Bantuan</strong> | <strong>PPSPM</strong> | <strong>Bendahara Pengeluaran</strong> | <strong>Kepala SPPG</strong> |     |     |     |     |
-| 12 | Melakukan Pembelian bahan baku | | | | ████ | | | | b | | sesuai PKS dan Juknis |
-| 13 | Melakukan pengendalian mutu, pemantauan dan evaluasi, jika:&lt;br/&gt;a. Sesuai, lanjut&lt;br/&gt;b. Tidak sesuai, memerintahkan perbaikan/penggantian | | | | | | | ◆ | a | Petunjuk teknis PKS | |
-| 14 | Melakukan pengolahan | | | | ████ | | | | | | |
-| 15 | Melakukan pengendalian mutu, pemantauan dan evaluasi, jika:&lt;br/&gt;a. Sesuai, lanjut&lt;br/&gt;b. Tidak sesuai, memerintahkan perbaikan/penggantian | | | | | | | ◆ | a | Makanan yang sesuai standar | |
-| 16 | Melakukan Pengiriman MBG ke penerima bantuan | | | | ████ | | | | | Kendaraan R4 | makanan diterima penerima bantuan |
-| 17 | Menyampaikan pengajuan pencairan dana | | | | | | ████ | | BAST&lt;br/&gt;Laporan&lt;br/&gt;Surat&lt;br/&gt;Pertanggungjawaban&lt;br/&gt;Bukti&lt;br/&gt;Pengiriman&lt;br/&gt;Tanda Terima | |
-| 18 | Melakukan persetujuan pencairan | | | | | | | ████ | | Surat Perintah Membayar | |
-| 19 | Pencairan dana | | | | ████ | | | | | Dana Tersalurkan | 3x24 jam tidak cair maka dana bisa diambil di KPPN |
-| 20 | Menerima laporan pertanggungjawaban | ████ | | | | | | | | | |</p>
+<!--StartFragment--><html><head></head><body><h1>Tabel Lengkap Aktivitas Pelaksanaan Program</h1>
+<h2>📊 Matriks Penanggung Jawab dan Output Kegiatan (Lanjutan)</h2>
+<p>| No | Aktivitas | Pelaksanaan |||||| Partisipasi/peran | Output | Keterangan |
+|----|-----------|:--:|:---:|:---:|:---------------:|:-----:|:--------------------:|:----------:|-------------------|--------|------------|
+|    |           | <strong>PA</strong> | <strong>KPA</strong> | <strong>PPK</strong> | <strong>Penerima Bantuan</strong> | <strong>PPSPM</strong> | <strong>Bendahara Pengeluaran</strong> | <strong>Kepala SPPG</strong> |  |  |  |</p>
+<h3><strong>D. TAHAP PELAKSANAAN BANTUAN</strong></h3>
+
+No | Aktivitas | PA | KPA | PPK | Penerima Bantuan | PPSPM | Bendahara Pengeluaran | Kepala SPPG | Partisipasi/peran | Output | Keterangan
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+12 | Melakukan Pembelian bahan baku |   |   |   | 🔵🔵 |   |   |   |   |   | Sesuai PKS dan Juknis
+13 | Melakukan pengendalian mutu, pemantauan dan evaluasi, jika: <br>a. Sesuai, lanjut <br>b. Tidak sesuai, memerintahkan perbaikan/penggantian |   |   |   |   |   |   | 🔵 | Petunjuk teknis PKS |   |  
+
+
 <hr>
-<h2>📋 <strong>Detail Aktivitas Berdasarkan Tahapan</strong></h2>
-<h3>🛒 <strong>Tahap Pengadaan dan Persiapan</strong></h3>
-
-No | Aktivitas | Penanggung Jawab | Output | Keterangan
--- | -- | -- | -- | --
-12 | Melakukan Pembelian Bahan Baku | Penerima Bantuan | - | Sesuai PKS dan Juknis
-13 | Pengendalian Mutu Bahan Baku | Kepala SPPG | Petunjuk teknis PKS | Evaluasi: Sesuai (lanjut) / Tidak sesuai (perbaikan)
-
-</body></html><!--EndFragment-->
+<h2>📊 Distribusi Peran Utama</h2>
+<h3><strong>Penerima Bantuan</strong> 🔵🔵</h3>
+<ul>
+<li>Pembelian bahan baku (No. 12)</li>
+<li>Pengiriman produk (No. 14, 16)</li>
+<li>Pencairan dana (No. 19)</li>
+</ul>
+<h3><strong>Kepala SPPG</strong> 🔵</h3>
+<ul>
+<li>Quality control (No. 13, 15)</li>
+<li>Pelaporan pertanggungjawaban (No. 17)</li>
+</ul>
+<h3><strong>PPSPM</strong> 🔵🔵</h3>
+<ul>
+<li>Persetujuan pencairan (No. 18)</li>
+</ul>
+<h3><strong>KPA</strong> 🔵🔵</h3>
+<ul>
+<li>Penerimaan laporan akhir (No. 20)</li>
+</ul>
+<hr>
+<h2>⚠️ Catatan Khusus</h2>
+<ol>
+<li><strong>Pencairan Dana</strong>: Maksimal 3x24 jam, jika tidak cair bisa diambil di KPPN</li>
+<li><strong>Quality Control</strong>: Dilakukan 2 kali - saat bahan baku dan produk jadi</li>
+<li><strong>Dokumentasi</strong>: BAST, laporan, dan bukti pengiriman wajib disimpan</li>
+<li><strong>Kendaraan R4</strong>: Diperlukan untuk distribusi ke penerima bantuan</li>
+<li><strong>Standar Makanan</strong>: Harus sesuai dengan petunjuk teknis yang berlaku</li>
+</ol>
+<hr>
+<h2>🔄 Alur Lengkap (No. 12-20)</h2>
+<pre><code>Pembelian Bahan → QC Bahan → Pengiriman → QC Produk → 
+Distribusi MBG → Laporan BAST → Persetujuan → 
+Pencairan Dana → Laporan Akhir
+</code></pre></body></html><!--EndFragment-->
 </body>
 </html>
 
-
 ***
-halaman 16
+halaman 17
 
 3.4 Komponen  Kegiatan 
 1. Penyusunan Pedoman Umum dan Petunjuk Teknis 
@@ -1068,49 +1058,37 @@ berdasarkan waktu pemberian MBG:
 
 ***
 
-halaman 17
+halaman 18
 Tabel 3. Rujukan Angka Kecukupan Gizi Harian menurut kelompok umur 
 sasaran
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Kebutuhan Gizi Kelompok Sasaran</h1>
-<h2>Standar Nutrisi untuk Program Makanan Bergizi (MBG)</h2>
-<h2>📊 <strong>Tabel Kebutuhan Gizi Per Kelompok Sasaran</strong></h2>
+<!--StartFragment--><html><head></head><body><h1>Tabel Kebutuhan Gizi per Kelompok Sasaran</h1>
+<h2>📊 Standar Gizi Makanan Bergizi (MBG) per Kelompok Sasaran</h2>
 
-No | Kelompok Sasaran | Energi (kkal) | Energi (%) | Protein (gr) | Lemak (gr) | Karbohidrat (gr) | Waktu Pemberian | Rujukan % AKG
+No | Kelompok Sasaran | Energi (kkal) | Energi (kkal) % | Protein (gr) | Lemak (gr) % | Karbohidrat (gr) | Waktu Pemberian | Rujukan % AKG
 -- | -- | -- | -- | -- | -- | -- | -- | --
-1 | Siswa TK/PAUD | 328 | 23,4 | 25,0 | 23,7 | 20,9 | makan pagi | 20-25% AKG Harian
-2 | Siswa SD/MI (kelas 1-3) | 368,8 | 22,3 | 23,1 | 24,1 | 20,1 | makan pagi | 20-25% AKG Harian
-3 | Siswa SD/MI (kelas 4-6) | 531 | 32,2 | 33,1 | 30,9 | 31,0 | makan siang | 30-35% AKG Harian
-4 | Siswa SMP/MTs | 719 | 32,3 | 34,8 | 30,7 | 30,8 | makan siang | 30-35% AKG Harian
-5 | Siswa SMA/SMK/MA | 762,5 | 32,1 | 36,4 | 31,0 | 30,4 | makan siang | 30-35% AKG Harian
+1 | Siswa TK/PAUD | 328 | 23,4 | 25,0 | 23,7 | 20,9 | Makan pagi | 20-25% AKG Harian
+2 | Siswa SD/MI (kelas 1-3) | 368,8 | 22,3 | 23,1 | 24,1 | 20,1 | Makan pagi | 20-25% AKG Harian
+3 | Siswa SD/MI (kelas 4-6) | 531 | 32,2 | 33,1 | 30,9 | 31,0 | Makan siang | 30-35% AKG Harian
+4 | Siswa SMP/MTs | 719 | 32,3 | 34,8 | 30,7 | 30,8 | Makan siang | 30-35% AKG Harian
+5 | Siswa SMA/SMK/MA | 762,5 | 32,1 | 36,4 | 31,0 | 30,4 | Makan siang | 30-35% AKG Harian
 6 | SLB | - | - | - | - | - | Mengikuti kebutuhan gizi sesuai kelompok usia | -
-7 | Ibu Hamil | 818 | 33,3 | 40,4 | 32,1 | 31,9 | makan siang | 30-35% AKG Harian
-8 | Ibu Menyusui | 818 | 31,9 | 52,9 | 32,2 | 30,8 | makan siang | 30-35% AKG Harian
-9 | Anak Balita | 342 | 24,4 | 47,6 | 21,6 | 20,6 | makan siang | 30-35% AKG Harian
+7 | Ibu Hamil | 818 | 33,3 | 40,4 | 32,1 | 31,9 | Makan siang | 30-35% AKG Harian
+8 | Ibu Menyusui | 818 | 31,9 | 52,9 | 32,2 | 30,8 | Makan siang | 30-35% AKG Harian
+9 | Anak Balita | 342 | 24,4 | 47,6 | 21,6 | 20,6 | Makan siang | 30-35% AKG Harian
 
-</body></html><!--EndFragment-->
-</body>
-</html><html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Kebutuhan Gizi Kelompok Sasaran</h1>
-<h2>Standar Nutrisi untuk Program Makanan Bergizi (MBG)</h2>
-<h2>📊 <strong>Tabel Kebutuhan Gizi Per Kelompok Sasaran</strong></h2>
 
-No | Kelompok Sasaran | Energi (kkal) | Energi (%) | Protein (gr) | Lemak (gr) | Karbohidrat (gr) | Waktu Pemberian | Rujukan % AKG
--- | -- | -- | -- | -- | -- | -- | -- | --
-1 | Siswa TK/PAUD | 328 | 23,4 | 25,0 | 23,7 | 20,9 | makan pagi | 20-25% AKG Harian
-2 | Siswa SD/MI (kelas 1-3) | 368,8 | 22,3 | 23,1 | 24,1 | 20,1 | makan pagi | 20-25% AKG Harian
-3 | Siswa SD/MI (kelas 4-6) | 531 | 32,2 | 33,1 | 30,9 | 31,0 | makan siang | 30-35% AKG Harian
-4 | Siswa SMP/MTs | 719 | 32,3 | 34,8 | 30,7 | 30,8 | makan siang | 30-35% AKG Harian
-5 | Siswa SMA/SMK/MA | 762,5 | 32,1 | 36,4 | 31,0 | 30,4 | makan siang | 30-35% AKG Harian
-6 | SLB | - | - | - | - | - | Mengikuti kebutuhan gizi sesuai kelompok usia | -
-7 | Ibu Hamil | 818 | 33,3 | 40,4 | 32,1 | 31,9 | makan siang | 30-35% AKG Harian
-8 | Ibu Menyusui | 818 | 31,9 | 52,9 | 32,2 | 30,8 | makan siang | 30-35% AKG Harian
-9 | Anak Balita | 342 | 24,4 | 47,6 | 21,6 | 20,6 | makan siang | 30-35% AKG Harian
-
-</body></html><!--EndFragment-->
+<hr>
+<h2>⚠️ Panduan Implementasi</h2>
+<ol>
+<li><strong>Penyesuaian Porsi</strong>: Sesuaikan dengan standar gizi per kelompok</li>
+<li><strong>Waktu Pemberian</strong>: Patuhi jadwal makan pagi vs makan siang</li>
+<li><strong>Kebutuhan Khusus</strong>: Perhatikan kebutuhan tinggi protein untuk ibu menyusui dan anak balita</li>
+<li><strong>SLB</strong>: Rujuk ke kelompok usia yang sesuai</li>
+<li><strong>Monitoring</strong>: Pastikan mencapai target % AKG harian yang ditetapkan</li>
+</ol></body></html><!--EndFragment-->
 </body>
 </html>
 
@@ -1154,25 +1132,25 @@ halaman 19
 
 
 Gambar 8. Langkah Penyusunan Menu MBG 
-┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│       1         │    │       2         │    │       3         │
-│  Identifikasi   │───▶│  Susun master   │───▶│ Identifikasi    │
-│  jenis bahan    │    │     menu        │    │     resep       │
-│  pangan yang    │    │                 │    │                 │
-│ akan digunakan  │    │                 │    │                 │
-└─────────────────┘    └─────────────────┘    └─────────────────┘
-                                                       │
-                                                       ▼
-┌─────────────────┐    ┌─────────────────┐            │
-│       5         │    │       4         │            │
-│    Hitung       │◀───│    Hitung       │◀───────────┘
-│  kebutuhan      │    │  kebutuhan      │
-│ bahan pangan    │    │ bahan pangan    │
-│     total       │    │  menggunakan    │
-│                 │    │ standar makanan │
-│                 │    │ sesuai kelompok │
-│                 │    │    sasaran      │
-└─────────────────┘    └─────────────────┘
+``
+## 🔄 Alur Penyusunan Menu MBG
+
+[1] Identifikasi jenis bahan pangan yang akan digunakan
+      │
+      ▼
+[2] Susun master menu
+      │
+      ▼
+[3] Identifikasi resep
+      │
+      ▼
+[4] Hitung kebutuhan bahan pangan menggunakan standar makanan sesuai kelompok sasaran
+      │
+      ▼
+[5] Hitung kebutuhan bahan pangan total
+      ▲
+      └───────────────────────────────────────┘
+
 
 Dalam pelaksanaan program MBG Tahun Anggaran 2025, penyusunan master 
 menu dilakukan per minggu, yang terdiri atas kegiatan penetapan jenis/item 
@@ -1258,6 +1236,7 @@ e. Terjamin mutu dan keamanan pangan (mengikuti penerapan  5
 (lima) kunci keamanan pangan. 
 Gambar 9. Lima Kunci Keamanan Pangan WHO
 
+
 ┌─────────────────┐  ┌─────────────────┐
 │       🌡️        │  │       💧        │
 │   KUNCI 1       │  │   KUNCI 2       │
@@ -1267,7 +1246,7 @@ Gambar 9. Lima Kunci Keamanan Pangan WHO
 └─────────────────┘  └─────────────────┘
 
 ┌─────────────────┐  ┌─────────────────┐
-│       🧼        │  │       🍳        │
+│       🧼       │  │       🍳        │
 │   KUNCI 3       │  │   KUNCI 4       │
 │   Jagalah       │  │   Masaklah      │
 │  kebersihan     │  │ dengan benar    │
@@ -1281,4 +1260,745 @@ Gambar 9. Lima Kunci Keamanan Pangan WHO
          │ pangan mentah   │
          │ dari pangan     │
          │    matang       │
-         └─────────────────┘
+         └─────────────────┘ ``
+
+    
+***
+halaman 22
+
+Gambar 10. Mekanisme Alur Penyiapan dan Penyaluran MBG 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Alur Persiapan dan Distribusi Makanan Bergizi</h1>
+<h2>🕐 Timeline Operasional Harian</h2>
+<pre><code>02:00 ──────► 10 menit ──────► 03:00 ──────► 04:30 ──────► 05:00
+  │              │              │             │             │
+Mulai          Persiapan      Petugas       Masak        Makanan
+Persiapan      Selesai        Mulai         Kloter       Siap
+Food                          Masak         Selesai      Plating
+Preparation
+</code></pre>
+<hr>
+<h2>📋 Alur Proses Lengkap</h2>
+<h3><strong>🌅 FASE PERSIAPAN (02:00 - 05:00)</strong></h3>
+<h4><strong>1️⃣ Tahap Awal (02:00 - 03:00)</strong></h4>
+
+Waktu | Aktivitas | Durasi
+-- | -- | --
+02:00 | Mulai persiapan food preparation | -
+02:00 - 02:10 | Persiapan petugas, sudah siap | 10 menit
+03:00 | Petugas masuk dan mulai | -
+
+
+<hr>
+<h2>🔄 Workflow Process</h2>
+<pre><code class="language-mermaid">graph TD
+    A[02:00 - Mulai Persiapan] --&gt; B[02:10 - Petugas Siap]
+    B --&gt; C[03:00 - Mulai Masak]
+    C --&gt; D[04:30 - Kloter 1 Selesai]
+    D --&gt; E[05:00 - Test Food &amp; Packing]
+    E --&gt; F[07:45 - Distribusi Kloter 1]
+    F --&gt; G[09:00 - Distribusi Kloter 2]
+    G --&gt; H[09:00+ - Distribusi Kloter 3]
+    H --&gt; I[13:30-15:00 - Quality Control]
+    I --&gt; J[Selesai &amp; Pembersihan]
+</code></pre>
+<hr>
+<h2>✅ Key Performance Indicators (KPI)</h2>
+<h3><strong>Waktu Kritis</strong></h3>
+<ul>
+<li>⏰ <strong>Persiapan</strong>: Maksimal 10 menit (02:00-02:10)</li>
+<li>⏰ <strong>Memasak</strong>: 1,5 jam per kloter (03:00-04:30)</li>
+<li>⏰ <strong>Packing</strong>: 30 menit (04:30-05:00)</li>
+<li>⏰ <strong>Distribusi</strong>: 7,5 jam total (07:45-15:00)</li>
+</ul>
+<h3><strong>Target Distribusi</strong></h3>
+<ul>
+<li>📦 <strong>Format</strong>: 10 porsi per satu ikat</li>
+<li>🎯 <strong>3 Kloter</strong>: TK/PAUD/SD1-2, SD3-6, SMP/SMA</li>
+<li>🚚 <strong>Metode</strong>: Driver + Kernet ke sekolah</li>
+</ul>
+<h3><strong>Quality Assurance</strong></h3>
+<ul>
+<li>🔍 <strong>Test Food</strong>: Setiap kloter sebelum packing</li>
+<li>🧽 <strong>Pembersihan</strong>: Dapur dan alat makan</li>
+<li>📊 <strong>Stock Control</strong>: Bahan baku dan alat makan</li>
+<li>✅ <strong>Final Check</strong>: Sebelum karyawan pulang</li>
+</ul>
+<hr>
+<h2>📝 Catatan Operasional</h2>
+<blockquote>
+<p><strong>💡 Tips Efisiensi:</strong></p>
+<ul>
+<li>Persiapan maksimal 10 menit untuk mengoptimalkan waktu</li>
+<li>Sistem kloter memastikan makanan fresh saat distribusi</li>
+<li>Quality control dilakukan di setiap tahap</li>
+<li>Pembersihan dan stock check sebagai tahap akhir</li>
+</ul>
+</blockquote>
+<blockquote>
+<p><strong>⚠️ Critical Points:</strong></p>
+<ul>
+<li>Test food wajib dilakukan sebelum packing</li>
+<li>10 porsi per ikat untuk kemudahan distribusi</li>
+<li>Driver dan kernet bekerja sama untuk efisiensi</li>
+<li>Quality control bahan baku sebelum karyawan pulang</li>
+</ul>
+</blockquote></body></html><!--EndFragment-->
+</body>
+</html>!
+
+
+Keterangan: 
+1. MBG disiapkan dan diolah setiap hari yaitu dari senin-jumat (setiap hari 
+untuk  siswa, ibu hamil, ibu menyusui dan anak balita). 
+2. Pengolahan MBG dilakukan maksimal 4-6 jam sebelum makan bersama 
+dilaksanakan        di sekolah; 
+3. Waktu makan bersama dilaksanakan pada istirahat pertama (makan pagi) 
+atau makan  siang; 
+4. Menu yang disajikan harus dicek mutu dan keamanan pangan secara fisik 
+(warna, rasa, aroma) terlebih dahulu oleh pihak penyedia (juru masak) 
+sebelum diantarkan; dan dicek oleh pihak sekolah ketika MBG tiba di 
+sekolah; 
+5. MBG diberikan kepada siswa dengan menggunakan ompreng dalam 
+keadaan baik dan aman termasuk untuk ibu hamil, ibu menyusui dan anak 
+balita; 
+6. Pengiriman MBG kepada ibu hamil, ibu menyusui dan anak balita bekerja 
+sama dengan kader posyandu dan kader KB setempat. 
+7. Siswa menggunakan alat makan (sendok dan garpu) yang dibawa dari 
+rumah pada setiap hari makan. 
+8. Siswa membawa air minum dari rumah setiap hari.
+
+***
+halaman 23
+
+3.6 Tata Kelola Bantuan Pemerintah 
+3.6.1 Pemberi Bantuan Pemerintah 
+Sumber pendanaan untuk membiayai kegiatan program MBG 
+Tahun 2025 berasal dari DIPA APBN Badan Gizi Nasional tahun 
+2025  yang dialokasikan di 5.000 SPPG Tahun 2025 yang 
+tersebar di 38 provinsi di Indonesia. 
+3.6.2 Penggunaan Dana  Bantuan Pemerintah 
+Dana Bantuan Pemerintah harus dibelanjakan seluruhnya pada 
+tahun anggaran berjalan. Semua pengeluaran dana Bantuan 
+Pemerintah harus mendapatkan otorisasi kepala SPPG dan 
+pengurus Yayasan. Apabila terdapat sisa dana sampai dengan 
+akhir tahun anggaran (31 Desember 2025), pihak penerima 
+bantuan Pemerintah harus mengembalikan dana tersebut 
+dengan menyampaikan bukti surat setoran sisa dana ke rekening 
+Kas Negara kepada PPK sesuai dengan  Perjanjian Kerjasama 
+(PKS) 
+sebagai 
+dokumen 
+pertanggungjawaban bantuan. 
+3.6.3 Pertanggungjawaban Bantuan Pemerintah 
+tambahan 
+laporan 
+Pihak Penerima bantuan Pemerintah menyampaikan laporan 
+pertanggungjawaban kepada PPK BGN setelah pekerjaan 
+selesai setiap 2 minggu sekali, dengan melampirkan: 
+1. Berita Acara Serah Terima (BAST) memuat: 
+a. Jumlah dana yang dipergunakan, dana yang 
+diajukan/ditagihkan, dan dana yang dibayarkan melalui 
+pembayaran. 
+b. Pekerjaan telah diselesaikan sesuai dengan kontrak; dan 
+c. Pernyataan bahwa bukti-bukti pengeluaran telah disimpan. 
+2. Tanda terima setiap kali penyaluran MBG kepada penerima 
+bantuan. 
+3. Pertanggungjawaban administrasi kegiatan harus disusun 
+laporan yang dilengkapi dengan dokumentasi pelaksanaan 
+kegiatan (foto/video, dll) dan daftar hadir penerima bantuan. 
+Berdasarkan atas laporan pertanggungjawaban seperti di atas, 
+
+***
+halaman 24
+
+selanjutnya PPK BGN melakukan verifikasi terhadap laporan 
+dimaksud dan dokumen pendukungnya, untuk selanjutnya PPK 
+BGN mengesahkan      Berita Acara Serah Terima. 
+3.6.4 Ketentuan Perpajakan 
+Penerima bantuan dalam melakukan belanja dana bantuan pemerintah 
+wajib memperhatikan ketentuan perpajakan sesuai peraturan perundang
+undangan. Ketentuan perpajakan sebagaimana dimaksud meliputi 
+ketentuan wajib pungut dan wajib potong kepada wajib pajak atas 
+pembelanjaan yang berasal dari dana bantuan pemerintah. Pajak yang 
+telah dipungut atau di potong, wajib disetorkan ke rekening kas negara 
+sesuai ketentuan yang berlaku. 
+
+***
+halaman 25
+
+BAB 4 
+PELAKSANAAN MAKAN BERGIZI GRATIS 
+4.1 Penyiapan Dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) 
+4.1.1 Dapur SPPG BGN 
+Semua sarana dan prasarana dapur SPPG milik BGN dibiayai oleh APBN 
+dan dibangun oleh BGN dengan ketentuan sebagai berikut : 
+1. Spesifikasi Tanah 
+a. Luas tanah: 600 - 1000 meter persegi 
+b. Luas bangunan: 300 - 800 meter persegi. 
+c. Status tanah: pinjam pakai dari Pemda atau TNI Polri. 
+d. Lokasi: Lokasi dekat dengan lingkungan sekolah 3.000 anak 
+sekolah dalam radius maksimal 6 km atau jarak tempuh max 20 
+menit dari lokasi. 
+e. Kondisi: Dalam Kondisi siap bangun, tidak perlu pematangan lahan. 
+f. Listrik: Terjangkau layanan PLN. 
+g. Jalan: 
+1) Akses logistik yang memadai. 
+2) Jalan akses lebar  5 meter. 
+h. Lingkungan :  
+1) Lingkungan sekitar higienis. 
+2) Tidak berdekatan dengan Tempat Pembuangan Akhir (TPA) 
+sampah. 
+3) Tidak berdekatan dengan kandang. 
+i. Konflik : Tidak dalam kondisi sengketa dengan pihak manapun. 
+2. Spesifikasi Bangunan  
+Persyaratan teknis dan gambar teknis (Lampiran 2). 
+3. Alat dapur 
+Konfigurasi alat dapur dan spesifikasi teknis (Lampiran 3). 
+4. Alat makan  
+Alat makan berbentuk foodtray tipe foodgrade antara lain berbahan 
+stainless steel tipe 316 atau 430 tetapi diutamakan tipe 304  
+a. Mempunyai 5 cekungan.  
+b. Terdiri dari tutup atas tinggi 4,5cm dan tutup bawah tinggi 1,5cm 
+(total tinggi 6cm). 
+c. Dimensi 22cm x 28cm x 6cm (akan digunakan pada saat produk 
+dalam negeri dinyatakan siap). 
+d. Ketebalan plat 0,4mm s/d 0,6mm. 
+e. Diutamakan produksi dalam negeri. 
+f. Gambar teknis (Lampiran 3). 
+5. Sarana dan prasarana  
+Konfigurasi dan spesifikasi teknis (Lampiran 4). 
+6. Alsintor terdiri dari : 
+a. Komputer 2 unit. 
+b. Laptop 1 unit. 
+c. Camera video conference 1 unit. 
+d. Printer 1 unit. 
+e. Tv monitor 1 unit. 
+7. Seragam relawan 3 buah x 50 orang = 150 buah seragam, spesifikasi 
+(Lampiran 5). 
+8. Nametag ruangan.
+***
+halaman 26
+
+9. Kendaraan 2 unit spesifikasi (Lampiran 6). 
+4.1.2 Dapur SPPG Mandiri Standar BGN 
+Semua sarana dan prasarana dapur SPPG mandiri dibangun dan dibiayai 
+secara mandiri dengan standar BGN sebagai berikut : 
+1. Spesifikasi tanah. Sesuai dengan standar BGN. 
+2. Spesifikasi bangunan. Sesuai dengan standar BGN. 
+3. Alat dapur. Sesuai dengan standar BGN. 
+4. Alat makan. Sesuai dengan standar BGN. 
+5. Sarana dan prasarana. Sesuai dengan standar BGN. 
+6. Alsintor. Sesuai dengan standar BGN. 
+7. Seragam relawan. Sesuai dengan standar BGN.  
+8. Nametag ruangan. Sesuai dengan standar BGN. 
+9. Kendaraan 2 unit (sewa). Sesuai dengan standar BGN. 
+4.1.3 Dapur SPPG Mandiri Bangunan Sudah Berdiri 
+Semua sarana dan prasarana dapur SPPG mandiri terhadap bangunan yang 
+sudah berdiri direnovasi dibiayai secara mandiri dengan ketentuan sebagai 
+berikut: 
+1. Spesifikasi Tanah 
+a. Luas tanah: Menyesuaikan luas bangunan. 
+b. Status tanah: SHM. (Milik sendiri/sewa minimal 5 tahun) 
+c. Lokasi: Lokasi dekat dengan lingkungan sekolah 3.000 anak 
+sekolah dalam radius maksimal 6 km atau jarak tempuh max 20 
+menit dari lokasi. 
+d. Listrik: Terjangkau layanan PLN. 
+e. Jalan: 
+1) Akses logistik yang memadai. 
+2) Jalan akses lebar  5 meter. 
+f. Lingkungan 
+1) Lingkungan sekitar higienis. 
+2) Tidak berdekatan denganTempat Pembuangan Akhir (TPA) 
+sampah. 
+3) Tidak berdekatan dengan kandang. 
+g. Konflik: Tidak dalam kondisi sengketa dengan pihak manapun. 
+2. Spesifikasi Bangunan  
+a. Luas bangunan minimal 150m2. 
+b. Kebutuhan ruangan sesuai dengan standar BGN harus terpenuhi. 
+3. Alat dapur sesuai standar BGN. 
+4. Alat makan sesuai standar BGN. 
+5. Alsatri sesuai standar BGN. 
+6. Alsintor sesuai standar BGN. 
+7. Seragam relawan sesuai standar BGN. 
+8. Nametag ruangan sesuai standar BGN. 
+9. Kendaraan 2 unit (sewa) sesuai standar BGN. 
+Lakukan  inspeksi  dan  sertifikasi  berkala  terhadap  fasilitas  dapur  
+dan peralatan, beserta standar perawatan.
+
+
+***
+halaman 27
+
+4.1.4 Dapur SPPG Khusus  
+Dapur SPPG khusus adalah dapur yang diperuntukan untuk melayani 
+penerima manfaat dengan kondisi tertentu: 
+1. Dapur khusus untuk melayani penerima manfaat kurang dari 1.000 orang. 
+Dapur tersebut akan didesign khusus terhadap ukuran bangunan, 
+konfigurasi alat dapur dan jumlah relawan pekerja dapur untuk melayani 
+daerah 3T (dalam proses pembahasan). 
+2. Dapur khusus untuk melayani penerima manfaat yang berada di 
+kepulauan-kepulauan. Dapur ini diperuntukan untuk melayani penerima 
+manfaat yang berada di wilayah kepulauan-kepulauan dengan jumlah 
+relatif kecil dan tersebar dengan menggunakan alat angkut sarana laut 
+dan menggunakan menu makanan yang berbeda (makanan kering). 
+(Dalam proses pembahasan). 
+4.2 Verifikasi SPPG 
+1. Tim verifikasi melaksanakan verifikasi data pada portal 
+mitra.bgn.go.id. 
+2. Hasil verifikasi diunduh oleh koordinator Tim verifikasi dan 
+diserahkan kepada staf Kepala Biro SDM yang ditunjuk 
+3. Staf Kepala Biro SDM lalu menugaskan SPPI untuk survey 
+lapangan hasil survey lapangan dilaporkan kepada Tim 
+verifikasi.  
+4. Rapat sidang verifikasi akhir kepada calon mitra oleh tim 
+verifikasi sbb: 
+a. Kelengkapan sarana dan prasarana secara virtual dan fisik 
+oleh tim validasi dan atau Kepala SPPG. 
+b. Kesiapan personil relawan SPPG. 
+c. Kesiapan data isian administrasi (mandatory) tim validasi 
+melakukan pengecekan data terakhir untuk melengkapi 
+data yang kurang, memperbaiki data yang salah, untuk 
+meyakinkan data isian yang lengkap dan sesuai. Formulir 
+(Lampiran 8). 
+d. Kesesuaian Proposal. 
+1) Indeks sesuai dengan penerima manfaat. 
+2) Indeks kemahalan harga sesuai wilayah. 
+3) Jumlah hari operasional SPPG dalam 2 minggu 
+(maksimal 10 hari) 
+5. Rapat sidang verifikasi akhir oleh Tim Verifikasi untuk 
+penentuan SPPG siap operasional, dipimpin oleh Ketua Tim 
+verifikasi SPPG atau Kepala BGN atau Waka BGN. 
+6. Ketua Tim Verifikasi mengeluarkan berita acara hasil verifikasi 
+SPPG siap operasional selanjutnya sebagai dasar penempatan 
+Kepala SPPG dan penetapan Penerima Bantuan oleh PPK
+
+***
+halaman 28
+
+disahkan KPA dan diketahui oleh Deputi Penyediaan dan 
+Penyaluran. 
+7. SPPG yang telah ditetapkan kelengkapan dan dinyatakan layak 
+untuk operasional maka akan dibuatkan rekening sppg dalam 
+bentuk virtual account sebagai rekening pencairan dana 
+bantuan dan dilampirkan dalam surat keputusan PPK yang 
+merupakan  dasar pembuatan perjanjian Kerjasama (PKS) 
+antara PPK dengan Penerima Bantuan. 
+4.3 Penerima Bantuan (Yayasan) 
+BGN telah menentukan penerima bantuan dalam program MBG berupa bantuan 
+pemerintah (Banper) kepada Yayasan, sehingga Yayasan sebagai Penerima 
+Bantuan dalam program MBG untuk memenuhi gizi masyarakat, adapun proses 
+penetapan Yayasan sebagai Penerima Bantuan BGN sebagai berikut :  
+1. Yayasan mendaftar sebagai calon mitra mandiri melalui website 
+https://mitra.bgn.go.id/. 
+2. Data isian portal mitra calon Penerima Bantuan diperiksa oleh Tim Verifikasi. 
+3. Calon mitra wajib melengkapi dan memperbaiki jika ada kesalahan atau 
+kekurang lengkapan data isian pada portal mitra 
+4. Yayasan dinyatakan siap menjadi Penerima Bantuan jika memenuhi 
+persyaratan sebagai berikut : 
+a. Mempunyai sarana dan prasarana dapur SPPG yang lengkap sesuai 
+dengan standar BGN dengan kapasitas sesuai pengajuan penerima 
+manfaat. 
+b. Data administrasi lengkap dan valid (mandatory) disertai kelengkapan 
+dokumen legal berupa Akte pendirian, SK  kemenhum, NPWP. 
+c. Telah mempunyai tenaga kerja oprasional SPPG. 
+d. Tim Verifikasi membuat berita acara Verifikasi bagi Yayasan yang telah 
+memenuhi syarat. 
+5. Tim Verval membuat berita acara Verval bagi yayasan yang telah memenuhi 
+syarat operasional. 
+6. Tugas dan tanggungjawab Yayasan sebagai penerima bantuan sebagai 
+berikut: 
+a. Yayasan dan Kepala SPPG mendata calon penerima manfaat sesuai 
+nama dan alamat, selanjutnya Yayasan menetapkan penerima manfaat. 
+b. Menandatangani PKS antara PPK dengan Penerima Bantuan.  
+c. Mengajukan proposal setiap 2 minggu sekali (10 hari sekolah) (Lampiran 
+10). 
+d. Menerima dana bantuan MBG melalui transfer langsung ke rekening 
+sppg dalam bentuk Virtual Account/regular Bank Himbara atas nama 
+Yayasan dan KASPPG (sebagai maker dan approval) dikecualikan 
+kepada daerah yang sulit jaringan internet  dapat menggunakan rekening 
+regular yaitu rekening bersama yayasan dan Kepala SPPG. 
+e. Yayasan dan Kepala SPPG secara bersama sama mencairkan dana
+***
+halaman 29
+
+Banper untuk belanja bahan, operasional dan sewa. 
+f. Yayasan dibantu oleh relawan SPPG mendistribusikan MBG kepada penerima manfaat. 
+g. Menerima tanda terima pemberian MBG dari perwakilan penerima manfaat. 
+h. Penerima bantuan membuat dokumen sebagai berikut:  
+1) Membuat laporan dan evaluasi pelaksanaan MBG pada setiap 
+pelaksanaan kegiatan (2 minggu sekali) (Lampiran 14). 
+2) Berita Acara Serah Terima (BAST) penerimaan dana. 
+3) Bukti setoran pajak sesuai dengan ketentuan yang berlaku. 
+4) Bukti setoran ke kas negara apabila terdapat sisa dana di akhir tahun. 
+5) Dokumentasi. 
+6) Tanda terima penyerahan MBG. 
+i. Yayasan hanya  diperbolehkan memiliki 10 SPPG dalam satu 
+provinsi, dan maksimal 5 SPPG yang berlokasi di lebih dari satu 
+provinsi, kecuali yayasan instansi dan organisasi tidak ada 
+pembatasan jumlah SPPG. 
+7. Prosedur penggantian Yayasan 
+a. Yayasan/Penerima Bantuan telah operasional melaksanakan MBG 
+kepada penerima manfaat. 
+b. Mengajukan surat permohonan penggantian Yayasan/Penerima 
+Bantuan ditujukan kepada ketua Tim Verifikasi, tembusan PPK, isi surat 
+berisi tentang alasan tentang penggantian Yayasan/Penerima Bantuan 
+dan mencantumkan calon pengganti Yayasan/Penerima Bantuan. 
+c. Tim Verifikasi melaksanakan pendalaman terhadap permohonan 
+penggantian Yayasan/Penerima Bantuan. 
+d. Tim Verifikasi memberikan rekomendasi (Ya/Tidak) tentang penggantian 
+Yayasan/Penerima Bantuan. 
+e. Apabila tim Verifikasi merekomendasikan untuk penggantian 
+Yayasan/Penerima Bantuan, maka Tim Verifikasi akan membuat berita 
+acara penggantian Yayasan/Penerima Bantuan. 
+f. PPK akan menindaklanjuti dengan surat keputusan (SK) penetapan 
+Penerima Bantuan yang disahkan oleh KPA. 
+g. PPK akan membuat PKS dengan Yayasan/Penerima Bantuan yang 
+baru. 
+h. PPK akan mendaftarkan Yayasan/Penerima Bantuan yang baru ke 
+KPPN melalui aplikasi ”SAKTI” sebagai Supplier dan menghapus 
+Yayasan/Penerima Bantuan yang lama. 
+4.4 SPPI Sebagai Kepala SPPG 
+1. SPPI direkrut dari sarjana berbagai jurusan, selanjutnya dididik dan dilatih 
+
+***
+halaman 30
+
+serta dibekali manajemen, kepemimpinan dan pengetahuan untuk menjadi kepala SPPG. 
+2. SPPI diberi penugasan sebagai Kepala SPPG diupayakan sesuai dengan asal personel tersebut. 
+3. Penempatan berdasarkan  surat keputusan setelah SPPG siap operasional. 
+4. Tugas dan tanggung jawab Kepala SPPG adalah sebagai berikut:  
+a. Kepala SPPG dan Yayasan mendata calon penerima manfaat sesuai nama dan alamat. 
+b. Kepala SPPG dan Yayasan mencairkan dana Banper untuk belanja bahan, operasional dan sewa. 
+c. Operasional SPPG dalam mengolah bahan makanan menjadi makanan siap saji. 
+d. Pendistribusian MBG kepada penerima manfaat sesuai nama dan alamat. 
+e. Menginventaris tanda terima pemberian MBG kepada penerima manfaat. 
+f. Menyiapkan SPPG agar selalu siap operasional baik sarana dan 
+prasarana maupun personel. 
+g. Membuat laporan dan evaluasi pelaksanaan operasional MBG. 
+4.5 Penerima Manfaat 
+1. Penerima manfaat pada program MBG sebagai berikut 
+a. Anak Balita. 
+b. PAUD/TK/RA. 
+c. SD/MI. 
+d. SMP/MTS. 
+e. SMA/MA/SMK. 
+f. SLB. 
+g. Santri. 
+h. Pendidikan khusus 
+i. Ibu hamil. 
+j. Ibu menyusui. 
+2. Calon penerima manfaat didata dan diiventarisir oleh Penerima Bantuan 
+(Yayasan) dan Kepala SPPG berdasarkan geospasial dan waktu tempuh 
+distribusi makanan dari SPPG ke lokasi penerima manfaat maksimal 20 
+menit. Selanjutnya ditetapkan sebagai Penerima Manfaat oleh Penerima 
+Bantuan (Yayasan). 
+3. Penerima manfaat terdata sesuai nama dan alamat. 
+4. Penerima manfaat menerima program MBG dengan ketentuan sebagai 
+berikut: 
+a. Terdata sebagai penerima manfaat oleh penerima bantuan/ dapur SPPG 
+sesuai dengan areal servicenya. 
+b. Penerima MBG hanya pada hari sekolah hari senin-jumat maksimal 5 
+hari dalam seminggu, hari libur sekolah tidak diberikan program MBG. 
+c. Pada saat dapur SPPG operasional. 
+5. Khusus pada bulan puasa penerima manfaat diberikan menu khusus berupa 
+makanan yang tidak mudah basi (kering), diberikan pada jam menjelang 
+pulang sekolah dengan menggunakan kantong totebag tanpa foodtray. 
+6. Penerima manfaat akan dipantau perkembangan gizinya melalui pengukuran 
+tinggi badan, berat badan, dan metode lain (status gizi) sesuai dengan 
+
+***
+halaman 31
+
+prosedur Kesehatan setiap 6 bulan sekali. 
+4.6 Perjanjian Kerjasama 
+1. Perjanjian Kerjasama operasional dapur SPPG antara BGN diwakili oleh 
+PPK dengan penerima bantuan (yayasan) dilaksanakan setelah berita acara 
+hasil verifikasi dikeluarkan oleh tim verifikasi dan surat keputusan penetapan 
+mitra oleh PPK disahkan oleh KPA. Ketua Yayasan adalah pejabat yang 
+menandatangani PKS atau pejabat yang ditunjuk melalui surat kuasa dan 
+pejabat yang ditunjuk tercantum dalam akte pendirian Yayasan. 
+2. Perjanjian Kerjasama (PKS) memuat tentang: (template Lampiran 11) 
+a. Hak dan kewajiban kedua belah pihak. 
+b. Jumlah bantuan yang diberikan. 
+c. Tata cara dan syarat penyaluran. 
+d. Pernyataan kesanggupan penerima Bantuan Pemerintah untuk 
+menggunakan bantuan sesuai rencana yang telah disepakati. 
+e. Pernyataan kesanggupan penerima Bantuan Pemerintah untuk 
+menyetorkan sisa dana yang tidak digunakan ke Kas Negara. 
+f. Sanksi.
+g. Penyampaian laporan penggunaan  dana secara berkala kepada PPK. 
+h. Penyampaian laporan pertanggungjawaban kepada PPK setelah pekerjaan selesai atau akhir tahun anggaran. 
+3. Tugas dan tanggung jawab Penerima Bantuan 
+a. Mendata dan menginventarisir calon penerima manfaat sesuai dengan 
+geospasial dan waktu tempuh distribusi. 
+b. Menetapkan jumlah penerima manfaat sesuai kategori: 
+1) Anak Balita. 
+2) PAUD/TK. 
+3) SD kelas 1 sampai dengan kelas 3. 
+4) SD kelas 4 sampai dengan kelas 6. 
+5) SMP sederajat. 
+6) SMA sederajat. 
+7) Sekolah keagamaan. 
+8) Pendidikan khusus lainnya 
+9) Ibu hamil. 
+10) Ibu menyusui. 
+c. Mengajukan proposal sesuai template. 
+d. Melaksanakan dan menaati perjanjian kerjasama. 
+e. Menghindari tindakan yang dapat merugikan negara demi memperoleh 
+keuntungan sepihak. 
+f. Membuat laporan pertanggung jawaban oprasional dan keuangan. 
+g. Melengkapi administrasi Yayasan dan SPPG (Asuransi dan sertifikat 
+SPPG sesuai dengan ketentuan yang berlaku 
+4. Tugas dan tanggung jawab Badan Gizi Nasional sebagai Penyalur Bantuan 
+Pemerintah sebagai berikut: 
+a. Mengajukan pembayaran ke KPPN sesuai proposal dari Penerima 
+Bantuan. 
+b. Menyalurkan dana bantuan ke Penerima Bantuan melalui KPPN. 
+c. Menugaskan Kepala SPPG sebagai perwakilan BGN untuk operasional 
+dapur SPPG. 
+
+***
+halaman 32
+
+d. Menerima laporan dari Penerima Bantuan atas pelaksanaan MBG di 
+SPPG. 
+e. Melaksanakan pengawasan dan pemantauan terhadap pelaksanaan 
+MBG di setiap dapur SPPG. 
+f. Melaksanakan monitoring dan evaluasi terhadap pelaksanaan MBG di 
+setiap dapur SPPG. 
+4.7 Proposal (Bahan Baku, Operasional, dan Sewa) 
+1. Penerima bantuan sebelum SPPG operasional terlebih dahulu 
+menetapkan jumlah penerima manfaat. 
+2. Pengajuan proposal berdasarkan jumlah penerima manfaat sesuai 
+aplikasi ”SAKTI” sebagai berikut: 
+a. Anak Balita   
+b. PAUD/TK/RA   
+c. SD/MI kelas 1 - 3   
+d. SD/MI kelas 4 - 6   
+e. SMP/MTS    
+f. SMA/MA/SMK   
+g. SLB    
+h. Santri   
+i. Pendidikan khusus lainnya 
+j. Ibu hamil   
+k. Ibu menyusui    
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+: ... orang 
+3. Komponen pengelompokan penerima manfaat dan indeks proposal 
+pengajuan untuk oprasional SPPG: 
+a. Belanja Bahan at cost 
+1) Anak Balita, Paud/TK/RA, SD/MI kelas 1-3 sebesar maksimal 
+Rp.8.000/orang, kecuali wilayah yang ditetapkan berdasarkan 
+kemahalan harga dapat mengajukan proposal tidak diperbolehkan 
+melebihi dari indeks kemahalan (Lampiran 12). 
+2) SD/Mi kelas 4-6, SMP/MTS. SMA/MA/SMK, SLB, Santri, ibu hamil, ibu 
+menyusui sebesar maksimal Rp.10.000/orang, kecuali wilayah yang 
+ditetapkan berdasarkan kemahalan harga dapat mengajukan proposal 
+tidak diperbolehkan melebihi dari indeks kemahalan (Lampiran 12). 
+b. Biaya Operasional at cost 
+Pengajuan proposal biaya operasional maksimal Rp.3.000/orang (tidak 
+ada indeks kemahalan), adapun komponen biaya operasional sebagai 
+berikut: 
+1) Listrik. 
+2) Internet/telepon. 
+3) Gas. 
+4) Air. 
+5) Gaji/honor relawan pekerja SPPG. 
+6) Asuransi kecelakaan kerja (BPJS) relawan. 
+7) Insentif kader Posyandu dan kader lainnya (ibu hamil, ibu menyusui 
+dan balita) (Lihat Lampiran 23). Yang dimaksud dengan biaya Insentif 
+kader adalah biaya yang dikeluarkan khusus untuk kelompok sasaran 
+ibu hamil, ibu menyusui dan balita, yang besarannya dengan rata-rata 
+Rp.500,00/penerima manfaat per hari operasional. 
+
+***
+halaman 33
+
+8) BBM oprasional kendaraan pengantar makanan. 
+9) Pengeluaran lainnya untuk operasional SPPG. 
+c. Sewa Pengajuan proposal biaya sewa maksimal Rp.2.000/orang (tidak ada 
+indeks kemahalan), adapun komponen biaya sewa sebagai berikut: 
+1. Sewa tanah. 
+2. Sewa bangunan. 
+3. Sewa alat dapur. 
+4. Sewa alat makan. 
+5. Sewa kendaraan pengantar makanan. 
+6. Sewa genset (bila ada). 
+7. Sewa lainnya. 
+Biaya sewa akan disesuaikan setelah proses akreditasi SPPG selesai. 
+d. Penerima bantuan mengajukan proposal kebutuhan operasional 2 
+minggu sebelum pelaksanaan mulai operasional SPPG, diharapkan 
+penerima bantuan (Yayasan) tidak menggunakan dana talangan pada 
+saat SPPG operasional. 
+e. Penerima bantuan mengajukan proposal untuk operasional 2 minggu 
+(maksimal 10 hari sekolah) dan mengajukan kembali untuk 2 minggu 
+selanjutnya setelah operasional SPPG 2 minggu sebelumnya telah 
+berakhir, demikian seterusnya untuk pengajuan proposal penerima 
+bantuan. 
+f. Pengajuan proposal harus sesuai dengan ketentuan sebagai berikut: 
+1) Jumlah penerima manfat sesuai dengan nyata di lapangan. 
+2) Pengelompokan penerima manfaat sesuai ketentuan diatas. 
+3) Pengajuan indeks harga sesuai pengelompokan penerima manfaat 
+dan besaran harganya, kecuali wilayah yang telah ditetapkan 
+kemahalan harga. 
+4) Pengajuan proposal pada setiap 2 minggu (maksimal 10 hari). 
+5) Proposal harus sesuai antara jumlah penerima manfaat dengan 
+pengajuan dana. 
+6) Apabila proposal tidak sesuai dengan ketentuan diatas maka proposal 
+akan dikembalikan dan tidak dapat diproses pencairan dananya, 
+pencairan dana akan diproses apabila proposal telah sesuai dengan 
+ketentuan diatas. 
+4. Prosedur penambahan dan pengurangan penerima manfaat adalah sebagai 
+berikut: 
+a. Penambahan jumlah penerima manfaat sebagai berikut: 
+1) Penetapan jumlah penerima manfaat sebanyak 3.000 sampai 
+dengan 4.000 orang. 
+2) Pada saat operasional awal jumlah penerima manfaat kurang dari 
+jumlah yang ditetapkan 3.000 sampai dengan 4.000 orang, penerima 
+bantuan akan menambah jumlah penerima manfaat dari hasil 
+pendataan atau permintaan sekolah untuk dilayani program MBG. 
+3) Penerima bantuan mengajukan penambahan jumlah penerima 
+manfaat dituangkan ke dalam pengajuan proposal pada tahap 2 
+minggu berikutnya. 
+4) Setelah pencairan dana dari proposal sudah menambahkan jumlah 
+penerima manfaat, penambahan pemberian MBG dapat 
+dilaksanakan. 
+b. Pengurangan jumlah penerima manfaat.
+***
+halaman 34
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><p> :</p>
+<hr>
+<h1>📑 Petunjuk Teknis Pengajuan dan Pencairan Dana Banper</h1>
+<h2>1️⃣ Penyesuaian Dana Operasional</h2>
+<ul>
+<li><p>Jika jumlah penerima manfaat nyata <strong>tidak sesuai</strong> dengan dana yang diajukan:</p>
+<ul>
+<li>Akan terdapat <strong>sisa dana operasional</strong>.</li>
+<li>Proposal tahap berikutnya harus <strong>mengurangkan sisa dana operasional</strong> tersebut.</li>
+</ul></li>
+<li><p>Jika terjadi <strong>pengurangan jumlah penerima manfaat</strong> saat operasional:</p>
+<ul>
+<li>Sisa dana operasional digunakan sebagai <strong>faktor pengurang</strong> pada proposal tahap berikutnya.</li>
+<li>Proposal berikutnya harus <strong>disesuaikan dengan jumlah nyata penerima manfaat</strong>.</li>
+</ul></li>
+</ul>
+<h2>📎 Template Proposal</h2>
+<ul>
+<li>Gunakan <strong>Lampiran 10</strong> sebagai template proposal pengajuan dana Banper.</li>
+</ul>
+<hr>
+<h2>💰 4.8 Mekanisme Pencairan Dana</h2>
+<ol>
+<li>Penetapan penerima bantuan oleh <strong>PPK</strong>, disahkan oleh <strong>KPA</strong>, dan diketahui oleh <strong>Deputi Penyediaan dan Penyaluran</strong>.</li>
+<li>Pencairan dana dari <strong>KPPN ke rekening SPPG</strong>:
+<ul>
+<li>Menggunakan <strong>Virtual Account (VA)</strong>.</li>
+<li>Untuk daerah dengan kendala jaringan internet, menggunakan <strong>rekening reguler</strong>.</li>
+</ul></li>
+<li>Setiap SPPG hanya menggunakan <strong>satu nomor rekening atas nama Yayasan</strong>.</li>
+<li>Pendaftaran penerima bantuan sebagai supplier melalui aplikasi <strong>SAKTI</strong>:
+<ul>
+<li>Data isian harus sesuai dengan aplikasi.</li>
+</ul></li>
+<li>Pengajuan proposal harus sesuai dengan:
+<ul>
+<li>Pengelompokan.</li>
+<li>Indeks harga.</li>
+<li>Jumlah penerima manfaat.</li>
+</ul></li>
+<li>Pengajuan <strong>Surat Permintaan Pembayaran (SPP)</strong> oleh PPK melalui aplikasi SAKTI, mencakup:
+<ul>
+<li>Kategori penerima manfaat.</li>
+<li>Jenis bank dan nomor rekening SPPG.</li>
+</ul></li>
+<li>Pengajuan <strong>Surat Perintah Membayar (SPM)</strong> oleh PPSPM melalui aplikasi SAKTI.</li>
+<li><strong>SP2D (Surat Perintah Pencairan Dana)</strong> diterbitkan oleh KPPN berdasarkan SPM dari PPSPM.</li>
+<li>Dana dicairkan ke rekening penerima bantuan <strong>maksimal 2 hari kerja</strong> setelah SP2D diterbitkan.</li>
+</ol>
+<hr>
+<h2>🍽️ 4.9 Pelaksanaan Operasional Dapur SPPG</h2>
+<h3>4.9.1 Organisasi dan Tugas</h3>
+<p><strong>Total Tenaga Kerja Relawan: 50 Orang</strong></p>
+
+Jabatan | Jumlah
+-- | --
+Kepala SPPG | 1 orang
+Pengawas Produksi dan Kualitas (Ahli Gizi) | 1 orang
+Pengawas Pengadaan Bahan Pangan (Akuntan) | 1 orang
+Pengawas Pemeliharaan dan Penghantaran | 1 orang
+Persiapan Bahan Makanan | 4 orang
+Pengolahan Bahan Makanan | 10 orang
+Pemorsian | 9 orang
+Packing | 1 orang
+Distribusi | 4 orang
+Petugas Kebersihan | 2 orang
+Pencuci Alat Makan | 16 orang
+
+
+<hr>
+<p>Jja.</p>
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+***
+halaman 35
+2. Struktur Oraganisasi  
+Struktur organisasi terlampir sesuai dengan gambar di bawah ini: 
+Gambar 11 Struktur Pengorganisasian Pekerja SPPG
+ 
+![alt](https://claude.ai/api/136d54ca-146f-4e99-8b2f-1675586302d5/files/6695876c-24ba-47cb-ab40-2a71f2ce01bc/preview)
+
+***
+halaman 35
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>3. Tugas dan Tanggung Jawab SPPG</h1>
+<h2>📋 a. Gambaran Umum</h2>
+<p>Berikut adalah tugas dan tanggung jawab umum yang harus dipenuhi oleh seluruh personel SPPG:</p>
+
+No | Tugas dan Tanggung Jawab | Deskripsi
+-- | -- | --
+1 | Pelayanan Prima | Melayani dan bekerja dengan sepenuh hati
+2 | Penampilan Profesional | Menggunakan seragam sesuai aturan yang berlaku
+3 | Kebersihan Area Kerja | Menjaga dan membersihkan area kerja
+4 | Etika Kerja | Menjaga etika, sopan, dan santun selama bekerja
+5 | Kepatuhan Regulasi | Patuh dan taat terhadap aturan yang berlaku
+6 | Pemeliharaan Inventaris | Menjaga dan memelihara barang inventaris unit pelayanan
+7 | Keamanan Pangan | Mematuhi regulasi keamanan makanan dan pengelolaan limbah
+
+
+<hr>
+<h2>💡 Best Practices</h2>
+<h3><strong>🔧 Operasional Excellence</strong></h3>
+<ul>
+<li>Implementasi sistem FIFO (First In, First Out) untuk inventory</li>
+<li>Standard Operating Procedures (SOP) untuk semua proses</li>
+<li>Regular training dan pengembangan kapasitas tim</li>
+<li>Preventive maintenance schedule untuk semua equipment</li>
+</ul>
+<h3><strong>🛡️ Risk Mitigation</strong></h3>
+<ul>
+<li>Emergency response plan untuk situasi darurat</li>
+<li>Backup supplier untuk bahan baku kritis</li>
+<li>Cross-training staff untuk fleksibilitas operasional</li>
+<li>Regular audit internal untuk compliance check</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
