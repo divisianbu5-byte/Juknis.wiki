@@ -521,3 +521,387 @@ gambar 3. Alur Koordinasi Program MBG
 ├── SEKOLAH
 ├── MADRASAH
 └── PUSKESMAS
+
+
+***
+halaman 10
+
+BAB 3 
+PERSYARATAN PENETAPAN DAN TATA KELOLA BANTUAN  
+PEMERINTAH MELALUI KEGIATAN PROGRAM MBG 
+3.1 Persyaratan Penetapan Lokasi, Penerima Bantuan, dan Penerima Manfaat 
+3.1.1 Persyaratan Lokasi SPPG 
+Penetapan lokasi pembangunan SPPG dilakukan berdasarkan beberapa 
+persyaratan sebagai berikut: 
+a. Pemerataan pembangunan SPPG dilakukan dengan cara menyesuaikan 
+jumlah SPPG disetiap kecamatan dengan jumlah penerima manfaat 
+setiap kecamatan yaitu jumlah peserta didik, ibu hamil, ibu menyusui, dan 
+balita, apabila jumlah SPPG telah memenuhi kebutuhan semua penerima 
+manfaat di kecamatan tersebut maka SPPG yang baru akan ditempatkan 
+di kecamatan lain dengan prioritas kepadatan jumlah penerima manfaat. 
+b. Berdasarkan geospasial titik SPPG dalam radius maksimal 6 km dan/atau 
+waktu tempuh maksimal 20 menit dengan jumlah penerima manfaat 
+sekitar 3.000-4.000 orang. 
+3.1.2 Persyaratan Penerima Bantuan Pemerintah 
+Penerima Bantuan Pemerintah yang ditetapkan harus memenuhi 
+persyaratan sebagai berikut: 
+a. Organisasi dalam bentuk Yayasan.  
+b. Menyiapkan unit bangunan, peralatan dapur, peralatan makan, alat 
+kantor, prasarana kantor dan genset sesuai dengan standar BGN. 
+c. Menunjuk pengurus/perwakilan yang ditempatkan pada SPPG. 
+d. Melaksanakan program MBG kepada penerima manfaat sesuai standar 
+gizi, perencanaan menu dengan porsi yang benar, mutu dan keamanan 
+pangan yang baik berdasarkan peraturan yang dikeluarkan oleh BGN. 
+e. Menyiapkan administrasi yang dibutuhkan. 
+3.1.3 Penerima Manfaat  
+Penerima manfaat kegiatan program MBG adalah seluruh siswa 
+PAUD/TK/RA, SD/MI, SMP/MTS, SMA/MA, SMK, SLB, pesantren, sekolah 
+keagamaan dan pendidikan layanan khusus (misalnya sekolah rimba,  rumah 
+singgah dan lain-lain)  serta ibu hamil, ibu menyusui  dan anak balita di 
+sekitar lokasi SPPG (dalam radius maksimal 6 km/waktu tempuh maksimal 
+20 menit) yang memenuhi persyaratan dan ditetapkan oleh PPK dan 
+disahkan oleh KPA Badan Gizi Nasional. Jumlah penerima manfaat
+
+
+***
+halaman 11
+
+diperkirakan mencapai 20 juta jiwa siswa  dan santri serta ibu hamil, ibu 
+menyusui dan anak balita di Tahun 2025 yang tersebar di 38 provinsi di 
+seluruh wilayah Indonesia. Jumlah penerima manfaat di setiap lokasi SPPG 
+dialokasikan kurang lebih untuk 3.000 – 4.000 penerima manfaat. 
+Pemberian MBG tahun 2025 bagi penerima manfaat efektif selama kurang 
+lebih 220 hari. Sekolah yang ditetapkan harus memenuhi kriteria sebagai 
+berikut: 
+1. Tercantum dalam sistem Data Pokok Pendidikan (DAPODIK) 
+Kementerian Pendidikan Dasar dan Menengah atau tercantum dalam 
+sistem data E Management Information System (EMIS), Kementerian 
+Agama; 
+2. Lokasi sekolah kurang lebih terletak dalam radius maksimal 6 km dari 
+SPPG dan/atau waktu tempuh distribusi sekitar 20 menit dari SPPG. 
+Pemberian MBG untuk ibu hamil dan ibu menyusui serta anak balita non 
+PAUD dilakukan setiap hari (Senin sampai Jumat), dengan mengikuti 
+pemenuhan Standar Gizi menurut kategori kelompok dan usia penerima 
+bantuan yang ditetapkan BGN. Dalam hal pendistribusian paket MBG bagi 
+ibu hamil, ibu menyusui dan anak balita, SPPG akan bekerjasama dan 
+mendayagunakan kader-kader setempat termasuk kader Posyandu, kader 
+PKK, bidan desa, Penyuluh KB/PLKB atau kader-kader lain yang biasa 
+berhubungan dengan ibu hamil, ibu menyusui dan anak balita untuk 
+distribusi paket MBG. Kader-kader ini termasuk berfungsi sebagai Kader 
+Pendamping yang akan memastikan bahwa paket MBG yang didistribusikan 
+dikonsumsi oleh penerima manfaat. Pendampingan dilakukan atas 
+partisipasi unsur komunitas, swasta atau perguruan tinggi. 
+Selain distribusi paket MBG setiap hari kepada penerima bantuan, kegiatan 
+makan bersama untuk kelompok ibu hamil, kelompok ibu menyusui dan 
+kelompok anak balita non PAUD bisa diselenggarakan sebulan sekali di 
+posyandu, dengan mengikuti jadwal kebiasaan rutin kegiatan posyandu 
+setempat. Kegiatan makan bersama sebulan sekali di posyandu dapat 
+digunakan sebagai sarana untuk melakukan edukasi gizi kepada kelompok 
+ibu hamil, ibu menyusui dan orang tua dari anak balita non PAUD.  
+Pendataan awal penerima bantuan ibu hamil, ibu menyusui dan anak balita 
+diseluruh Indonesia bersumber dari data Kementerian Kependudukan dan 
+Pembangunan Keluarga/BKKBN, yang selanjutnya akan diverifikasi dan 
+divalidasi oleh masing-masing SPPG di lapangan dengan berkoordinasi 
+melalui Dinas Kesehatan, Puskesmas/Posyandu, Kader Posyandu, Kader 
+PKK, Bidan Desa,  Penyuluh KB/PLKB atau kader-kader lain yang biasa 
+berhubungan dengan ibu hamil, ibu menyusui dan anak balita di lokasi 
+SPPG masing-masing.
+
+
+***
+halaman 12
+
+Gambar 4. Skema Model Distribusi Paket MBG untuk Ibu Hamil, Ibu 
+Menyusui dan Anak Balita 
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Skema Model Distribusi Paket MBG</h1>
+<h2>untuk Ibu Hamil, Ibu Menyusui dan Anak Balita</h2>
+<pre><code>                                PENDATAAN
+                          IBU HAMIL, IBU MENYUSUI
+                             &amp; ANAK BALITA
+                                    |
+                                    ▼
+                              ┌─────────────┐
+                              │    SPPG     │
+                              │ Memasak MBG │
+                              │Sesuai Standar│
+                              │Gizi Seimbang │
+                              └─────────────┘
+                                    |
+                                    ▼
+                            ┌───────────────┐
+                            │ PENYIAPAN MBG │
+                            └───────────────┘
+                                    |
+                                    ▼
+                            ┌───────────────┐
+                            │ PENGIRIMAN MBG│
+                            └───────────────┘
+                                    |
+                    ┌───────────────┼───────────────┐
+                    ▼               ▼               ▼
+              ┌─────────────┐ ┌─────────────┐ ┌─────────────┐
+              │SETIAP HARI: │ │             │ │SEBULAN SEKALI:│
+              │SENIN-JUMAT/ │ │      +      │ │SESUAI JADWAL │
+              │   SABTU     │ │             │ │  POSYANDU   │
+              └─────────────┘ └─────────────┘ └─────────────┘
+                    |                               |
+                    ▼                               ▼
+        ┌─────────────────────┐            ┌──────────────┐
+        │   DISTRIBUSI HARIAN │            │MAKAN BERSAMA │
+        └─────────────────────┘            │  POSYANDU   │
+                    |                      └──────────────┘
+        ┌───────────┼───────────┐                  |
+        ▼           ▼           ▼                  ▼
+  ┌─────────┐ ┌─────────┐ ┌─────────┐    ┌────────────────┐
+  │Paket MBG│ │Paket MBG│ │Paket MBG│    │MBG DIANTAR KE  │
+  │Ibu Hamil│ │Ibu      │ │Anak     │    │POSYANDU &amp;      │
+  │         │ │Menyusui │ │Balita   │    │DIMAKAN BERSAMA │
+  └─────────┘ └─────────┘ └─────────┘    │DI POSYANDU     │
+        |           |           |        └────────────────┘
+        ▼           ▼           ▼                  |
+  ┌─────────┐ ┌─────────┐ ┌─────────┐             |
+  │Kader → │ │Kader → │ │Kader → │             ▼
+  │Rumah   │ │Rumah   │ │Rumah   │    ┌─────────┬─────────┬─────────┐
+  │Ibu     │ │Ibu     │ │Anak    │    │Ibu      │Ibu      │Anak     │
+  │Hamil   │ │Menyusui│ │Balita  │    │Hamil    │Menyusui │Balita   │
+  └─────────┘ └─────────┘ └─────────┘    └─────────┴─────────┴─────────┘
+        |           |           |
+        └───────────┼───────────┘
+                    ▼
+            ┌────────────────┐
+            │MBG DIANTAR KE  │
+            │RUMAH &amp; DIMAKAN │
+            │   DI RUMAH     │
+            └────────────────┘
+</code></pre>
+<h2>📋 Alur Distribusi Paket MBG</h2>
+<h3>🔍 <strong>Tahap 1: Persiapan</strong></h3>
+<ul>
+<li><strong>Pendataan</strong> → Mencatat data ibu hamil, ibu menyusui, dan anak balita</li>
+<li><strong>SPPG</strong> → Memasak paket MBG sesuai standar gizi seimbang dan pemorsian</li>
+</ul>
+<h3>📦 <strong>Tahap 2: Penyiapan dan Pengiriman</strong></h3>
+<ul>
+<li><strong>Penyiapan MBG</strong> → Mempersiapkan paket makanan bergizi</li>
+<li><strong>Pengiriman MBG</strong> → Distribusi dengan 2 model berbeda</li>
+</ul>
+<hr>
+<h2>🚚 <strong>Model Distribusi A: Harian</strong></h2>
+
+Aspek | Detail
+-- | --
+Frekuensi | Setiap hari (Senin-Jumat/Sabtu)
+Metode | Kader mengantarkan ke rumah
+Paket | 3 jenis: Ibu Hamil, Ibu Menyusui, Anak Balita
+Konsumsi | Di rumah masing-masing
+
+
+<h3>Alur Distribusi Posyandu:</h3>
+<ol>
+<li><strong>MBG diantar ke Posyandu</strong></li>
+<li><strong>Makan bersama</strong> untuk:
+<ul>
+<li>Ibu Hamil</li>
+<li>Ibu Menyusui</li>
+<li>Anak Balita</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h2>✅ <strong>Karakteristik Program</strong></h2>
+<h3>🎯 <strong>Target Sasaran</strong></h3>
+<ul>
+<li>Ibu Hamil</li>
+<li>Ibu Menyusui</li>
+<li>Anak Balita</li>
+</ul>
+<h3>🥗 <strong>Standar Gizi</strong></h3>
+<ul>
+<li>Sesuai standar gizi seimbang</li>
+<li>Pemorsian berdasarkan kelompok usia</li>
+<li>Pemorsian berdasarkan kondisi (hamil/menyusui)</li>
+</ul>
+<h3>👥 <strong>Pelaksana</strong></h3>
+<ul>
+<li><strong>SPPG</strong>: Penyiapan dan memasak</li>
+<li><strong>Kader</strong>: Distribusi dan pengantaran</li>
+<li><strong>Posyandu</strong>: Koordinasi program bulanan</li>
+</ul></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+3.1.4 Bentuk Bantuan Pemerintah 
+Bantuan Pemerintah berbentuk paket bantuan MBG sesuai dengan 
+mekanisme dan prosedur  yang ditetapkan dalam petunjuk teknis ini, 
+kemudian akan ditransfer dari Kas Negara ke rekening Penerima Bantuan 
+(Yayasan), selanjutnya dikelola dan digunakan untuk pembelian bahan baku 
+makanan, biaya distribusi ke lokasi penerima bantuan,  serta biaya lainnya. 
+Penyaluran Bantuan Pemerintah dalam bentuk barang/paket MBG 
+ditatausahakan berdasarkan Berita Acara Serah Terima dari Pejabat 
+Pembuat  Komitmen kepada Penerima Bantuan Pemerintah. 
+3.1.5 Alokasi Anggaran dan Rincian Jumlah Bantuan Pemerintah 
+Kegiatan ini dilaksanakan menggunakan dana APBN TA 2025, dengan 
+mata anggaran  sebagai Bantuan Pemerintah. Alokasi anggaran yang 
+disediakan pada kegiatan Bantuan Pemerintah ini adalah berupa paket 
+bantuan MBG, yang dialokasikan melalui DIPA Badan Gizi Nasional TA 
+2025 dengan besaran bantuan rata-rata sebesar Rp 15.000 per penerima 
+manfaat bantuan pemerintah dengan memperhatikan harga pasar dan 
+kebutuhan minimal pemenuhan gizi yang ditetapkan oleh BGN (Tabel 3).  
+Biaya Bantuan Pemerintah tersebut mencakup: biaya bahan makanan at 
+cost, biaya operasional at cost (listrik, gas, air, gaji pekerja dapur, belanja 
+bahan bakar minyak, dll), dan biaya sewa (peralatan dapur, peralatan 
+masak, peralatan makan dan sewa kendaraan, dll). 
+
+
+***
+halaman 13
+
+Besaran angka tersebut dapat disesuaikan khusus untuk wilayah-wilayah 
+yang memiliki indeks kemahalan relatif tinggi dibanding wilayah yang lain. 
+Wilayah dengan indeks kemahalan yang relatif tinggi mencakup beberapa 
+kriteria antara lain: 
+1. Wilayah kepulauan yang sulit dijangkau  
+2. Wilayah pegunungan dan/atau wilayah dengan topografi yang sulit  
+3. Wilayah-wilayah Indonesia bagian Timur  
+ 
+ 
+3.1.6 Rincian Total Anggaran Bantuan Pemerintah menurut Jenis Penerima 
+Bantuan Program MBG  
+
+Tabel 2 Rincian total anggaran bantuan pemerintah
+
+| No | Jenis Bantuan Pemerintah | Target (Org) | Volume | Harga Satuan | Alokasi |
+|----|--------------------------|-------------|--------|-------------|---------|
+| 1 | Bantuan Makan Bergizi Anak PAUD/RA/TK/Sederajat Tahap I [380162 ORG X 70 HR] | 380.162 | 26.611.340 | 15.000 | 399.170.100.000 |
+|   | Bantuan Makan Bergizi Anak PAUD/RA/TK/Sederajat Tahap II [811444 ORG X 63 HR] | 811.444 | 51.120.972 | 15.000 | 766.814.580.000 |
+|   | Bantuan Makan Bergizi Anak PAUD/RA/TK/Sederajat Tahap III [2028609 ORG X 154 HR] | 2.028.609 | 312.405.786 | 15.000 | 4.686.086.790.000 |
+|   | **Total Bantuan Makan Bergizi Anak PAUD/RA/TK/Sederajat** | **2.028.609** | **390.138.098** | **15.000** | **5.852.071.470.000** |
+| 2 | Makan Bergizi Anak SD/MI/Sederajat Tahap I [1314757 ORG X 70 HR] | 1.314.757 | 92.032.990 | 15.000 | 1.380.494.850.000 |
+|   | Makan Bergizi Anak SD/MI/Sederajat Tahap II [2806312 ORG X 63 HR] | 2.806.312 | 176.797.656 | 15.000 | 2.651.964.840.000 |
+|   | Makan Bergizi Anak SD/MI/Sederajat Tahap III [7015780 ORG X 154 HR] | 7.015.780 | 1.080.430.120 | 15.000 | 16.206.451.800.000 |
+|   | **Total Bantuan Makan Bergizi Anak SD/MI/Sederajat** | **7.015.780** | **1.349.260.766** | **15.000** | **20.238.911.490.000** |
+| 3 | Makan Bergizi Anak SMP/MTS/Sederajat Tahap I [622767 ORG X 70 HR] | 622.767 | 43.593.690 | 15.000 | 653.905.350.000 |
+|   | Makan Bergizi Anak SMP/MTS/Sederajat Tahap II [1329279 ORG X 63 HR] | 1.329.279 | 83.744.577 | 15.000 | 1.256.168.655.000 |
+|   | Makan Bergizi Anak SMP/MTS/Sederajat Tahap III [3323198 ORG X 154 HR] | 3.323.198 | 511.772.492 | 15.000 | 7.676.587.380.000 |
+|   | **Total Bantuan Makan Bergizi Anak SMP/MTS/Sederajat** | **3.323.198** | **639.110.759** | **15.000** | **9.586.661.385.000** |
+| 4 | Makan Bergizi Anak SMA/MA/Sederajat Tahap I [566543 ORG X 70 HR] | 566.543 | 39.658.010 | 15.000 | 594.870.150.000 |
+|   | Makan Bergizi Anak SMA/MA/Sederajat Tahap II [1209270 ORG X 63 HR] | 1.209.270 | 76.184.010 | 15.000 | 1.142.760.150.000 |
+|   | Makan Bergizi Anak SMA/MA/Sederajat Tahap III [3023176 ORG X 154 HR] | 3.023.176 | 465.569.104 | 15.000 | 6.983.536.560.000 |
+|   | **Total Volume Bantuan Makan Bergizi Kepada Anak SMA/MA/SMK/Sederajat** | **3.023.176** | **581.411.124** | **15.000** | **8.721.166.860.000** |
+| 5 | Makan Bergizi Anak SLB Tahap I [7543 ORG X 70 HR] | 7.543 | 528.010 | 15.000 | 7.920.150.000 |
+|   | Makan Bergizi Anak SLB Tahap II [16101 ORG X 63 HR] | 16.101 | 1.014.363 | 15.000 | 15.215.445.000 |
+|   | Makan Bergizi Anak SLB Tahap III [40253 ORG X 154 HR] | 40.253 | 6.198.962 | 15.000 | 92.984.430.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Anak SLB** | **40.253** | **7.741.335** | **15.000** | **116.120.025.000** |
+| 6 | Makan Bergizi Anak Santri Tahap I [15269 ORG X 70 HR] | 15.269 | 1.068.830 | 15.000 | 16.032.450.000 |
+|   | Makan Bergizi Anak Santri Tahap II [32592 ORG X 63 HR] | 32.592 | 2.053.296 | 15.000 | 30.799.440.000 |
+|   | Makan Bergizi Anak Santri Tahap III [81479 ORG X 154 HR] | 81.479 | 12.547.766 | 15.000 | 188.216.490.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Anak Santri (Ponpes)** | **81.479** | **15.669.892** | **15.000** | **235.048.380.000** |
+| 7 | Makan Bergizi Ibu Hamil Bermasalah Tahap I [14659 ORG X 70 HR] | 14.659 | 1.026.130 | 15.000 | 15.391.950.000 |
+|   | Makan Bergizi Ibu Hamil Bermasalah Tahap II [31290 ORG X 63 HR] | 31.290 | 1.971.270 | 15.000 | 29.569.050.000 |
+|   | Makan Bergizi Ibu Hamil Bermasalah Tahap III [72767 ORG X 154 HR] | 72.767 | 11.206.118 | 15.000 | 168.091.770.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Ibu Hamil Bermasalah Gizi** | **72.767** | **14.203.518** | **15.000** | **213.052.770.000** |
+| 8 | Makan Bergizi Untuk Ibu Hamil Sehat Tahap I [59592 ORG X 70 HR] | 59.592 | 4.171.440 | 15.000 | 62.571.600.000 |
+|   | Makan Bergizi Untuk Ibu Hamil Sehat Tahap II [127198 ORG X 63 HR] | 127.198 | 8.013.474 | 15.000 | 120.202.110.000 |
+|   | Makan Bergizi Untuk Ibu Hamil Sehat Tahap III [340462 ORG X 154 HR] | 340.462 | 52.431.148 | 15.000 | 786.467.220.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Ibu Hamil Sehat** | **340.462** | **64.616.062** | **15.000** | **969.240.930.000** |
+| 9 | Makan Bergizi Balita BB Kurang Dan Tidak Naik Tahap I [93612 ORG X 70 HR] | 93.612 | 6.552.840 | 15.000 | 98.292.600.000 |
+|   | Makan Bergizi Balita BB Kurang Dan Tidak Naik Tahap II [199813 ORG X 63 HR] | 199.813 | 12.588.219 | 15.000 | 188.823.285.000 |
+|   | Makan Bergizi Balita BB Kurang Dan Tidak Naik Tahap III [534827 ORG X 154 HR] | 534.827 | 82.363.358 | 15.000 | 1.235.450.370.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Balita BB Kurang Dan Tidak Naik** | **534.827** | **101.504.417** | **15.000** | **1.522.566.255.000** |
+| 10 | Makan Bergizi Balita Gizi Kurang Tahap I [12086 ORG X 70 HR] | 12.086 | 846.020 | 15.000 | 12.690.300.000 |
+|   | Makan Bergizi Balita Gizi Kurang Tahap II [25798 ORG X 63 HR] | 25.798 | 1.625.274 | 15.000 | 24.379.110.000 |
+|   | Makan Bergizi Balita Gizi Kurang Tahap III [69053 ORG X 154 HR] | 69.053 | 10.634.162 | 15.000 | 159.512.430.000 |
+|   | **Bantuan Makan Bergizi Kepada Balita Gizi Kurang** | **69.053** | **13.105.456** | **15.000** | **196.581.840.000** |
+| 11 | Makan Bergizi Balita Sehat Tahap I [201231 ORG X 70 HR] | 201.231 | 14.086.170 | 15.000 | 211.292.550.000 |
+|   | Makan Bergizi Balita Sehat Tahap II [429521 ORG X 63 HR] | 429.521 | 27.059.823 | 15.000 | 405.897.345.000 |
+|   | Makan Bergizi Balita Sehat Tahap III [1149675 ORG X 154 HR] | 1.149.675 | 177.049.950 | 15.000 | 2.655.749.250.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Balita Sehat** | **1.149.675** | **218.195.943** | **15.000** | **3.272.939.145.000** |
+| 12 | Makan Bergizi Untuk Ibu Menyusui Tahap I [36929 ORG X 70 HR] | 36.929 | 2.585.030 | 15.000 | 38.775.450.000 |
+|   | Makan Bergizi Untuk Ibu Menyusui Tahap II [78824 ORG X 63 HR] | 78.824 | 4.965.912 | 15.000 | 74.488.680.000 |
+|   | Makan Bergizi Untuk Ibu Menyusui Tahap III [210984 ORG X 154 HR] | 210.984 | 32.491.536 | 15.000 | 487.373.040.000 |
+|   | **Total Bantuan Makan Bergizi Kepada Ibu Menyusui** | **210.984** | **40.042.478** | **15.000** | **600.637.170.000** |
+|   | **Total Bantuan Makan Bergizi Tahun Anggaran 2025** | **17.890.263** | **3.434.999.848** | **15.000** | **51.524.997.720.000** |
+
+
+***
+halaman 14
+
+3.2 Tahapan Penetapan Calon Penerima Bantuan (CPB) 
+Tahapan penetapan CPB dapat digambarkan sebagai berikut :
+
+Gambar 5. Skema Tahapan Seleksi CPB
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Skema Tahapan Seleksi CPB</h1>
+<h2>(Calon Pelaksana Bantuan)</h2>
+<pre><code>┌─────────────────────────┐      ┌─────────────────────────┐      ┌─────────────────────────┐
+│        TAHAP 1          │      │        TAHAP 2          │      │        TAHAP 3          │
+│    IDENTIFIKASI         │ ──── │      VERIFIKASI         │ ──── │         PKS             │
+│                         │      │                         │      │                         │
+│ • Penentuan/seleksi     │      │ • Data CPB              │      │ • SK Penetapan          │
+│   Calon Pelaksana       │      │ • Dokumen Keberadaan    │      │ • TTD Kontrak (PPK+     │
+│   Bantuan (CPB) yang    │      │   Lokasi                │      │   Ketua Pelaksana       │
+│   memenuhi kriteria     │      │ • Target Sasaran        │      │   Bantuan)              │
+│                         │      │ • Pengecekan Kesiapan   │      │                         │
+│                         │      │   di SPPG               │      │                         │
+└─────────────────────────┘      └─────────────────────────┘      └─────────────────────────┘
+</code></pre>
+<hr>
+<h2>📋 Detail Tahapan Seleksi CPB</h2>
+<h3>🔍 <strong>Tahap 1: Identifikasi</strong></h3>
+
+Komponen | Deskripsi
+-- | --
+Tujuan | Menentukan dan menyeleksi calon pelaksana bantuan
+Kriteria | CPB harus memenuhi kriteria yang telah ditetapkan
+Output | Daftar CPB yang memenuhi syarat untuk tahap selanjutnya
+
+
+<p><strong>Dokumen yang Dihasilkan:</strong></p>
+<ul>
+<li>
+<p><strong>SK Penetapan CPB</strong></p>
+<ul>
+<li>Dasar hukum penetapan</li>
+<li>Identitas CPB yang ditetapkan</li>
+<li>Ruang lingkup tugas</li>
+</ul>
+</li>
+<li>
+<p><strong>Kontrak Kerja Sama</strong></p>
+<ul>
+<li>Pihak: PPK (Pejabat Pembuat Komitmen) + Ketua Pelaksana Bantuan</li>
+<li>Hak dan kewajiban masing-masing pihak</li>
+<li>Target dan indikator kinerja</li>
+<li>Jangka waktu pelaksanaan</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h2>🔄 <strong>Alur Proses Seleksi</strong></h2>
+<pre><code>Identifikasi CPB → Penilaian Kriteria → Verifikasi Data → 
+Verifikasi Lokasi → Cek Target Sasaran → Cek Kesiapan SPPG → 
+SK Penetapan → Kontrak → CPB Ditetapkan
+</code></pre>
+<hr>
+<h2>✅ <strong>Hasil Akhir Proses Seleksi</strong></h2>
+<p>Setelah melalui 3 tahapan, CPB yang terpilih akan:</p>
+<ul>
+<li>✅ Memiliki SK Penetapan resmi</li>
+<li>✅ Terikat kontrak dengan PPK</li>
+<li>✅ Siap melaksanakan program bantuan</li>
+<li>✅ Memiliki kewenangan untuk menjalankan SPPG</li>
+</ul>
+<hr>
+<h2>📝 <strong>Catatan Penting</strong></h2>
+<blockquote>
+<p><strong>PPK</strong> = Pejabat Pembuat Komitmen<br>
+<strong>SPPG</strong> = Sistem Penyediaan/Penyiapan Pangan Gizi<br>
+<strong>CPB</strong> = Calon Pelaksana Bantuan</p>
+</blockquote></body></html><!--EndFragment-->
+</body>
+</html>
