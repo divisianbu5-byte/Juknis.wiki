@@ -905,3 +905,295 @@ SK Penetapan → Kontrak → CPB Ditetapkan
 </blockquote></body></html><!--EndFragment-->
 </body>
 </html>
+
+3.3 Alur Proses Penetapan CPB dan Pemberian Bantuan Pemerintah   (Banper) 
+ 
+Alur proses pemberian bantuan pemerintah dilaksanakan sesuai 
+dengan Standar Operasional Prosedur sebagai berikut:
+
+***
+halaman 15
+
+Gambar 6. Alur Proses Pemberian Banper (Bagian 1/2)
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Timeline Aktivitas Proyek</h1>
+<h2>Jadwal Pelaksanaan dan Penanggung Jawab</h2>
+<h2>📊 <strong>Gantt Chart Aktivitas</strong></h2>
+<p>| No | Aktivitas | PA | KPA | PPK | Pelaksanaan ||||||| Partisipasi | Output | Keterangan |
+|----|-----------|----|----|-----|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+|    |           |    |    |     | <strong>Persiapan Bantuan</strong> | <strong>PPSP</strong> | <strong>Bimdinlat Penguatan</strong> | <strong>Kepala SPPG</strong> |     |     |     |     |
+| 1 | Menetapkan Identifikasi dan Seleksi Calon Pelaksana Bantuan (CPB) | | | ████ | | | | | Penyusunan Criteria/input tersedia sesuai kebutuhan dan PKS | Daftar CPB | |
+| 2 | Melaksanakan Seleksi CPB | | ████ | | | | | | Pedoman Umum Penyusunan Calon Penerima Bantuan | CPB yang memenuhi kriteria dan persyaratan | |
+| 3 | Menerbitkan SK Pelaksana Bantuan | | | ████ | | | | | | SK Pelaksana Bantuan | |
+| 4 | Mengesahkan SK Pelaksana Bantuan | | | ████████ | | | | | | SK Pelaksana Bantuan yang telah disahkan | |
+| 5 | Menerima SK Penetapan | | | | ████ | | | | | | |
+| 6 | Melakukan Penandatangan PKS | | | ████████ | | | | | PKS | | |
+| 7 | Menerima penguatan kemampuan Pelaksana | | | ████ | | | | | PKS. Kuisioner yang diperintahkan serta dari PA | | |
+| 8 | Melakukan penguatan kemampuan | | | ████ | | | | | Jadwal | Penyelesaian yang sesuai dengan PPK | |
+| 9 | Memberikan SPP | | | ████ | | | | | | | |
+| 10 | Memberikan SPM | | | | | | | | SPP. PKS diperintahkan untuk memberikan yang sesuai dari PPK serta PB | | SPM dan L.S |
+| 11 | Mengecek penyimpan Umum Bantuan | | | | ████ | | | | | Dana Masuk Rekening | |</p>
+<hr>
+<h2>📋 <strong>Detail Aktivitas dan Penanggung Jawab</strong></h2>
+<h3>🎯 <strong>Tahap Persiapan dan Seleksi</strong></h3>
+
+Aktivitas | Penanggung Jawab | Output | Keterangan
+-- | -- | -- | --
+Menetapkan Identifikasi dan Seleksi CPB | PPK | Daftar CPB | Penyusunan kriteria/input sesuai kebutuhan dan PKS
+Melaksanakan Seleksi CPB | KPA | CPB yang memenuhi kriteria | Pedoman Umum Penyusunan Calon Penerima Bantuan
+Menerbitkan SK Pelaksana Bantuan | PPK | SK Pelaksana Bantuan | -
+Mengesahkan SK Pelaksana Bantuan | PPK | SK Pelaksana Bantuan yang telah disahkan | -
+
+
+<hr>
+<h2>🔄 <strong>Alur Proses Utama</strong></h2>
+<pre><code>Identifikasi CPB → Seleksi CPB → Penerbitan SK → Pengesahan SK → 
+Penerimaan SK → Penandatanganan PKS → Penguatan Kemampuan → 
+SPP → SPM → Pencairan Dana
+</code></pre>
+<hr>
+<h2>📈 <strong>Timeline Visual</strong></h2>
+<pre><code>Bulan 1: ████████ (Seleksi dan Penetapan)
+         │
+         ├─ Identifikasi CPB
+         ├─ Seleksi CPB  
+         └─ Penerbitan &amp; Pengesahan SK
+
+Bulan 2: ████████ (PKS dan Penguatan)
+         │
+         ├─ Penandatanganan PKS
+         └─ Penguatan Kemampuan
+
+Bulan 3: ████████ (Pencairan)
+         │
+         ├─ Proses SPP/SPM
+         └─ Pencairan Dana
+</code></pre>
+<hr>
+<h2>✅ <strong>Dokumen Output Utama</strong></h2>
+<ol>
+<li><strong>Daftar CPB</strong> - Hasil identifikasi dan seleksi</li>
+<li><strong>SK Pelaksana Bantuan</strong> - Penetapan resmi pelaksana</li>
+<li><strong>PKS (Perjanjian Kerja Sama)</strong> - Kontrak pelaksanaan</li>
+<li><strong>SPM dan L.S</strong> - Surat Perintah Membayar dan Lampiran</li>
+<li><strong>Konfirmasi Dana</strong> - Verifikasi dana masuk rekening</li>
+</ol>
+<hr>
+<h2>📝 <strong>Catatan Penting</strong></h2>
+<blockquote>
+<p><strong>SPP</strong> = Surat Permintaan Pembayaran<br>
+<strong>SPM</strong> = Surat Perintah Membayar<br>
+<strong>L.S</strong> = Lampiran Surat<br>
+<strong>PKS</strong> = Perjanjian Kerja Sama<br>
+<strong>SPPG</strong> = Sistem Penyediaan Pangan Gizi</p>
+</blockquote></body></html><!--EndFragment-->
+</body>
+</html>
+
+
+***
+halaman 16
+
+Gambar 7. Alur Proses Pemberian Banper (Bagian 2/2)
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Timeline Aktivitas Pelaksanaan Proyek</h1>
+<h2>Jadwal Pelaksanaan dan Penanggung Jawab</h2>
+<h2>📊 <strong>Gantt Chart Aktivitas</strong></h2>
+<p>| No | Aktivitas | PA | KPA | PPK | Pelaksanaan ||||||| Perlengkapan | Output | Keterangan |
+|----|-----------|----|----|-----|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
+|    |           |    |    |     | <strong>Penerima Bantuan</strong> | <strong>PPSPM</strong> | <strong>Bendahara Pengeluaran</strong> | <strong>Kepala SPPG</strong> |     |     |     |     |
+| 12 | Melakukan Pembelian bahan baku | | | | ████ | | | | b | | sesuai PKS dan Juknis |
+| 13 | Melakukan pengendalian mutu, pemantauan dan evaluasi, jika:&lt;br/&gt;a. Sesuai, lanjut&lt;br/&gt;b. Tidak sesuai, memerintahkan perbaikan/penggantian | | | | | | | ◆ | a | Petunjuk teknis PKS | |
+| 14 | Melakukan pengolahan | | | | ████ | | | | | | |
+| 15 | Melakukan pengendalian mutu, pemantauan dan evaluasi, jika:&lt;br/&gt;a. Sesuai, lanjut&lt;br/&gt;b. Tidak sesuai, memerintahkan perbaikan/penggantian | | | | | | | ◆ | a | Makanan yang sesuai standar | |
+| 16 | Melakukan Pengiriman MBG ke penerima bantuan | | | | ████ | | | | | Kendaraan R4 | makanan diterima penerima bantuan |
+| 17 | Menyampaikan pengajuan pencairan dana | | | | | | ████ | | BAST&lt;br/&gt;Laporan&lt;br/&gt;Surat&lt;br/&gt;Pertanggungjawaban&lt;br/&gt;Bukti&lt;br/&gt;Pengiriman&lt;br/&gt;Tanda Terima | |
+| 18 | Melakukan persetujuan pencairan | | | | | | | ████ | | Surat Perintah Membayar | |
+| 19 | Pencairan dana | | | | ████ | | | | | Dana Tersalurkan | 3x24 jam tidak cair maka dana bisa diambil di KPPN |
+| 20 | Menerima laporan pertanggungjawaban | ████ | | | | | | | | | |</p>
+<hr>
+<h2>📋 <strong>Detail Aktivitas Berdasarkan Tahapan</strong></h2>
+<h3>🛒 <strong>Tahap Pengadaan dan Persiapan</strong></h3>
+
+No | Aktivitas | Penanggung Jawab | Output | Keterangan
+-- | -- | -- | -- | --
+12 | Melakukan Pembelian Bahan Baku | Penerima Bantuan | - | Sesuai PKS dan Juknis
+13 | Pengendalian Mutu Bahan Baku | Kepala SPPG | Petunjuk teknis PKS | Evaluasi: Sesuai (lanjut) / Tidak sesuai (perbaikan)
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+
+***
+halaman 16
+
+3.4 Komponen  Kegiatan 
+1. Penyusunan Pedoman Umum dan Petunjuk Teknis 
+Dalam pelaksanaan program MBG, BGN menyusun beberapa 
+Panduan sebagai berikut: 
+a. Pedoman Umum Penyelenggaraan Bantuan Pemerintah untuk 
+Program Makan Bergizi Gratis di Lingkungan Badan Gizi Nasional  
+Tahun Anggaran 2025. 
+b. Petunjuk Teknis Penyelenggaraan Bantuan Pemerintah untuk 
+Program Makan Bergizi Gratis Tahun Anggaran 2025. 
+2. Sosialisasi dan Publikasi Informasi 
+Sosialisasi program MBG dilakukan oleh Satuan Pelayanan 
+Pemenuhan Gizi (SPPG). Publikasi informasi dilakukan oleh  setiap 
+unit yang terlibat dalam kegiatan ini dari tingkat pusat sampai  ke 
+kecamatan/desa dan sekolah. 
+3. Identifikasi dan Verifikasi Calon Penerima Manfaat  
+Penerima Bantuan dan Kepala SPPG mengidentifikasi dan 
+memverifikasi Calon Penerima Manfaat berkoordinasi dengan dinas 
+pendidikan, dinas kesehatan dan kantor kementerian agama  tingkat 
+kabupaten/kota dengan memperhatikan kriteria penetapan sekolah 
+penerima bantuan dan kriteria penerima bantuan lainnya (ibu hamil, 
+ibu menyusui dan anak balita). 
+4. Penetapan Penerima Manfaat  
+Berdasarkan hasil verifikasi calon penerima manfaat (siswa dan 
+santri serta penerima bantuan lainnya) ditetapkan oleh Penerima 
+Bantuan sebagai penerima manfaat untuk program Makan Bergizi 
+Gratis. 
+5. Pemberian Makan Bergizi Gratis 
+Pemberian MBG kepada penerima manfaat dilakukan setiap hari 
+efektif sekolah selama 5 hari (senin-jumat) dan demikian juga untuk 
+ibu hamil, ibu menyusui dan anak balita.  
+6. Standar Gizi MBG 
+Dalam penyediaan Makan Bergizi Gratis (MBG), SPPG mengacu pada 
+Standar  Gizi sesuai yang tercantum dalam tabel Angka Kecukupan Gizi (AKG) 
+Harian menurut  kelompok umur sasaran. Kebutuhan gizi ini dihitung 
+berdasarkan waktu pemberian MBG: 
+
+***
+
+halaman 17
+Tabel 3. Rujukan Angka Kecukupan Gizi Harian menurut kelompok umur 
+sasaran
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Kebutuhan Gizi Kelompok Sasaran</h1>
+<h2>Standar Nutrisi untuk Program Makanan Bergizi (MBG)</h2>
+<h2>📊 <strong>Tabel Kebutuhan Gizi Per Kelompok Sasaran</strong></h2>
+
+No | Kelompok Sasaran | Energi (kkal) | Energi (%) | Protein (gr) | Lemak (gr) | Karbohidrat (gr) | Waktu Pemberian | Rujukan % AKG
+-- | -- | -- | -- | -- | -- | -- | -- | --
+1 | Siswa TK/PAUD | 328 | 23,4 | 25,0 | 23,7 | 20,9 | makan pagi | 20-25% AKG Harian
+2 | Siswa SD/MI (kelas 1-3) | 368,8 | 22,3 | 23,1 | 24,1 | 20,1 | makan pagi | 20-25% AKG Harian
+3 | Siswa SD/MI (kelas 4-6) | 531 | 32,2 | 33,1 | 30,9 | 31,0 | makan siang | 30-35% AKG Harian
+4 | Siswa SMP/MTs | 719 | 32,3 | 34,8 | 30,7 | 30,8 | makan siang | 30-35% AKG Harian
+5 | Siswa SMA/SMK/MA | 762,5 | 32,1 | 36,4 | 31,0 | 30,4 | makan siang | 30-35% AKG Harian
+6 | SLB | - | - | - | - | - | Mengikuti kebutuhan gizi sesuai kelompok usia | -
+7 | Ibu Hamil | 818 | 33,3 | 40,4 | 32,1 | 31,9 | makan siang | 30-35% AKG Harian
+8 | Ibu Menyusui | 818 | 31,9 | 52,9 | 32,2 | 30,8 | makan siang | 30-35% AKG Harian
+9 | Anak Balita | 342 | 24,4 | 47,6 | 21,6 | 20,6 | makan siang | 30-35% AKG Harian
+
+</body></html><!--EndFragment-->
+</body>
+</html><html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>Kebutuhan Gizi Kelompok Sasaran</h1>
+<h2>Standar Nutrisi untuk Program Makanan Bergizi (MBG)</h2>
+<h2>📊 <strong>Tabel Kebutuhan Gizi Per Kelompok Sasaran</strong></h2>
+
+No | Kelompok Sasaran | Energi (kkal) | Energi (%) | Protein (gr) | Lemak (gr) | Karbohidrat (gr) | Waktu Pemberian | Rujukan % AKG
+-- | -- | -- | -- | -- | -- | -- | -- | --
+1 | Siswa TK/PAUD | 328 | 23,4 | 25,0 | 23,7 | 20,9 | makan pagi | 20-25% AKG Harian
+2 | Siswa SD/MI (kelas 1-3) | 368,8 | 22,3 | 23,1 | 24,1 | 20,1 | makan pagi | 20-25% AKG Harian
+3 | Siswa SD/MI (kelas 4-6) | 531 | 32,2 | 33,1 | 30,9 | 31,0 | makan siang | 30-35% AKG Harian
+4 | Siswa SMP/MTs | 719 | 32,3 | 34,8 | 30,7 | 30,8 | makan siang | 30-35% AKG Harian
+5 | Siswa SMA/SMK/MA | 762,5 | 32,1 | 36,4 | 31,0 | 30,4 | makan siang | 30-35% AKG Harian
+6 | SLB | - | - | - | - | - | Mengikuti kebutuhan gizi sesuai kelompok usia | -
+7 | Ibu Hamil | 818 | 33,3 | 40,4 | 32,1 | 31,9 | makan siang | 30-35% AKG Harian
+8 | Ibu Menyusui | 818 | 31,9 | 52,9 | 32,2 | 30,8 | makan siang | 30-35% AKG Harian
+9 | Anak Balita | 342 | 24,4 | 47,6 | 21,6 | 20,6 | makan siang | 30-35% AKG Harian
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+****Catatan: perhitungan standar gizi MBG mengikuti peraturan Kementerian 
+Kesehatan no 28/2019****
+
+7. Perencanaan Menu 
+Perencanaan menu MBG di setiap SPPG merupakan serangkaian kegiatan 
+yang dilakukan untuk menyusun suatu hidangan atau menu dalam variasi yang 
+sesuai. Perencanaan menu MBG yang dilakukan memiliki beberapa prinsip 
+diantaranya: 
+a. Memenuhi kebutuhan gizi satu kali makan (Tabel 2) sesuai kelompok usia. 
+b. Menyesuaikan dengan dana yang disediakan. 
+c. Memberikan kenyamanan dengan sajian makanan yang sudah dikenal dan 
+berasal dari sumber pangan lokal. 
+d. Membantu membentuk kebiasaan makanan sehat (mengenalkan aneka 
+ragam sumber makanan secara dini). 
+e. Menggunakan sumber pangan yang aman dan lingkungan produksi 
+makanan dengan sanitasi dan hygiene yang baik. 
+f. Mengidentifikasi sasaran yang memiliki alergi, intoleransi, atau fobia 
+terhadap makanan tertentu dan menyediakan alternatif makanan lain. 
+g. Mempertimbangkan kesukaan dan ketidaksukaan anak terhadap makanan 
+dan menu yang diberikan. 
+h. Memperhatikan kesesuaian pemorsian makanan yang dihidangkan 
+dengan  perencanaan menu yang telah dibuat. 
+i. menggunakan bahan pangan wajib terfortifikasi seperti tepung terigu, 
+minyak kelapa sawit kemasan, garam beryodium, dan jika tersedia beras 
+terfortifikasi. 
+j. Penentuan bahan pangan dan menu yang akan diterapkan setiap SPPG 
+per siklus menu perlu dikoordinasikan antar tenaga gizi SPPG dalam satu 
+wilayah untuk mencegah kelangkaan bahan pangan. 
+
+***
+
+halaman 18
+Penyusunan menu MBG memiliki serangkaian langkah untuk diikuti 
+diantaranya: 
+
+***
+halaman 19
+
+
+Gambar 8. Langkah Penyusunan Menu MBG 
+┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
+│       1         │    │       2         │    │       3         │
+│  Identifikasi   │───▶│  Susun master   │───▶│ Identifikasi    │
+│  jenis bahan    │    │     menu        │    │     resep       │
+│  pangan yang    │    │                 │    │                 │
+│ akan digunakan  │    │                 │    │                 │
+└─────────────────┘    └─────────────────┘    └─────────────────┘
+                                                       │
+                                                       ▼
+┌─────────────────┐    ┌─────────────────┐            │
+│       5         │    │       4         │            │
+│    Hitung       │◀───│    Hitung       │◀───────────┘
+│  kebutuhan      │    │  kebutuhan      │
+│ bahan pangan    │    │ bahan pangan    │
+│     total       │    │  menggunakan    │
+│                 │    │ standar makanan │
+│                 │    │ sesuai kelompok │
+│                 │    │    sasaran      │
+└─────────────────┘    └─────────────────┘
+
+Dalam pelaksanaan program MBG Tahun Anggaran 2025, penyusunan master 
+menu dilakukan per minggu, yang terdiri atas kegiatan penetapan jenis/item 
+bahan pangan yang akan digunakan, penetapan frekuensi penggunaan bahan 
+pangan, penetapan  standar porsi berat bersih bahan pangan saat akan 
+dimasak dan anggaran belanja disesuaikan dengan kondisi masing-masing 
+SPPG dengan tetap memperhatikan prinsip perencanaan menu MBG. Menu 
+yang akan diterapkan dalam satu siklus sebaiknya disesuaikan dengan 
+kebutuhan gizi masing-masing kelompok sasaran. 
+8. Promosi dan Pemberian Edukasi Pangan dan Gizi 
+a. Pemasangan papan nama SPPG sesuai lokasi, dan penanda 
+ruangan di area SPPG. 
+b. Edukasi pangan dan gizi diberikan oleh Kedeputian Bidang 
+Promosi dan Kerjasama BGN melalui media sosial dan edukasi 
+ke sekolah-sekolah dan penerima bantuan lainnya seperti anak 
+usia di bawah lima tahun, ibu hamil, dan ibu menyusui di tingkat 
+kecamatan atau kelurahan melalui kader Posyandu dan kader 
+PKK. 
+c. Pemberdayaan dan Partisipasi Masyarakat 
+1) Pemberdayaan dan partisipasi masyarakat dalam distribusi MBG yang 
+diberikan pada komunitas masyarakat seperti Kader Institusi.
+
+***
+halaman 20
