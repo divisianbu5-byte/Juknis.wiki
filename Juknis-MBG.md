@@ -2417,7 +2417,7 @@ untuk makan siang
 | | | Nasi | 25 sdm | 250 | 250 |
 | | | Kentang | 5 buah | 618 | 525 |
 | | | Mie kering | 2½ gelas | 125 | 125 |
-| | | Roti putih | 7 lembar | 175 | 175 |
+| | | Roti putih | 7½ lembar | 175 | 175 |
 | | | Ubi | 2 ½ buah | 397 | 337.5 |
 | **Protein hewani** | 2 | Telur | 2 butir | 124 | 110 |
 | | | Daging ayam | 2 potong | 138 | 80 |
