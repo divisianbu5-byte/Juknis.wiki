@@ -1447,6 +1447,7 @@ f. Listrik: Terjangkau layanan PLN.
 g. Jalan: 
 1) Akses logistik yang memadai. 
 2) Jalan akses lebar  5 meter. 
+
 h. Lingkungan :  
 1) Lingkungan sekitar higienis. 
 2) Tidak berdekatan dengan Tempat Pembuangan Akhir (TPA) 
@@ -1458,6 +1459,7 @@ Persyaratan teknis dan gambar teknis (Lampiran 2).
 3. Alat dapur 
 Konfigurasi alat dapur dan spesifikasi teknis (Lampiran 3). 
 4. Alat makan  
+
 Alat makan berbentuk foodtray tipe foodgrade antara lain berbahan 
 stainless steel tipe 316 atau 430 tetapi diutamakan tipe 304  
 a. Mempunyai 5 cekungan.  
@@ -1625,7 +1627,7 @@ e. Yayasan dan Kepala SPPG secara bersama sama mencairkan dana
 halaman 29
 
 Banper untuk belanja bahan, operasional dan sewa. 
-f. Yayasan dibantu oleh relawan SPPG mendistribusikan MBG kepada penerima manfaat. 
+f. Yayasan dibantu oleh relawan SPPG mendistribusikan MBG kepada penerima manfaat.
 g. Menerima tanda terima pemberian MBG dari perwakilan penerima manfaat. 
 h. Penerima bantuan membuat dokumen sebagai berikut:  
 1) Membuat laporan dan evaluasi pelaksanaan MBG pada setiap 
@@ -1678,6 +1680,7 @@ e. Menginventaris tanda terima pemberian MBG kepada penerima manfaat.
 f. Menyiapkan SPPG agar selalu siap operasional baik sarana dan 
 prasarana maupun personel. 
 g. Membuat laporan dan evaluasi pelaksanaan operasional MBG. 
+
 4.5 Penerima Manfaat 
 1. Penerima manfaat pada program MBG sebagai berikut 
 a. Anak Balita. 
@@ -1690,6 +1693,7 @@ g. Santri.
 h. Pendidikan khusus 
 i. Ibu hamil. 
 j. Ibu menyusui. 
+
 2. Calon penerima manfaat didata dan diiventarisir oleh Penerima Bantuan 
 (Yayasan) dan Kepala SPPG berdasarkan geospasial dan waktu tempuh 
 distribusi makanan dari SPPG ke lokasi penerima manfaat maksimal 20 
@@ -1842,11 +1846,13 @@ d. Penerima bantuan mengajukan proposal kebutuhan operasional 2
 minggu sebelum pelaksanaan mulai operasional SPPG, diharapkan 
 penerima bantuan (Yayasan) tidak menggunakan dana talangan pada 
 saat SPPG operasional. 
+
 e. Penerima bantuan mengajukan proposal untuk operasional 2 minggu 
 (maksimal 10 hari sekolah) dan mengajukan kembali untuk 2 minggu 
 selanjutnya setelah operasional SPPG 2 minggu sebelumnya telah 
 berakhir, demikian seterusnya untuk pengajuan proposal penerima 
 bantuan. 
+
 f. Pengajuan proposal harus sesuai dengan ketentuan sebagai berikut: 
 1) Jumlah penerima manfat sesuai dengan nyata di lapangan. 
 2) Pengelompokan penerima manfaat sesuai ketentuan diatas. 
@@ -1862,6 +1868,7 @@ pencairan dana akan diproses apabila proposal telah sesuai dengan
 ketentuan diatas. 
 4. Prosedur penambahan dan pengurangan penerima manfaat adalah sebagai 
 berikut: 
+
 a. Penambahan jumlah penerima manfaat sebagai berikut: 
 1) Penetapan jumlah penerima manfaat sebanyak 3.000 sampai 
 dengan 4.000 orang. 
@@ -1964,8 +1971,6 @@ Gambar 11 Struktur Pengorganisasian Pekerja SPPG
  
 ![alt](https://claude.ai/api/136d54ca-146f-4e99-8b2f-1675586302d5/files/6695876c-24ba-47cb-ab40-2a71f2ce01bc/preview)
 
-***
-halaman 35
 
 <html>
 <body>
@@ -2002,3 +2007,484 @@ No | Tugas dan Tanggung Jawab | Deskripsi
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
+
+
+3. Tugas dan tanggungjawab SPPG 
+a. Gambaran Umum.  
+1) Melayani dan bekerja dengan sepenuh hati. 
+2) Menggunakan seragam sesuai aturan yang berlaku. 
+3) Menjaga dan membersihkan area kerja. 
+4) Menjaga etika, sopan, dan santun selama bekerja. 
+5) Patuh dan taat terhadap aturan yang berlaku. 
+6) Menjaga dan memelihara barang inventaris unit pelayanan. 
+7) Mematuhi regulasi keamanan makanan dan pengelolaan limbah. 
+b. Kepala Satuan Pelayanan Pemenuhan Gizi: 
+1) Mengawasi kinerja dan pengembangan tim, menetapkan jadwal 
+kerja, dan mengelola konflik. 
+2) Mengatur operasional harian dari mulai produksi hingga 
+distribusi. 
+3) Menjaga standar kualitas makanan, pelayanan, dan kebersihan. 
+4) Mengelola persediaan bahan mentah dan peralatan, serta 
+melakukan pemesanan untuk memastikan kecukupan stok. 
+5) Memantau anggaran, mengontrol biaya operasional, dan 
+memastikan semua berjalan sesuai tugas dan fungsinya. 
+6) Melakukan Monitoring dan evaluasi setiap seminggu sekali 
+kepada seluruh karyawan di Unit Pelayanan. 
+7) Melakukan Quality Control terhadap bahan baku yang 
+digunakan. 
+8) Selalu melakukan asset management terhadap barang yang 
+dimiliki. 
+9) Selalu melakukan pengawasan terhadap sanitasi lingkungan, 
+serangan dari hama pemukiman, hama gudang, dan sebulan 
+sekali melakukan pembersihan masal. 
+***
+halaman 36
+
+c. Pengawas Produksi dan Kualitas (Ahli Gizi) 
+1) Pengembangan Menu: Berkolaborasi dengan tim dapur untuk 
+merancang menu yang bergizi seimbang sesuai dengan 
+peraturan yang berlaku. 
+2) Labelisasi Nutrisi: Menghitung dan menyediakan informasi gizi 
+untuk setiap hidangan atau menu, termasuk kalori, protein, 
+lemak, karbohidrat, dan gizi lainnya. 
+3) Konsultasi Gizi: Menyediakan konsultasi gizi secara langsung 
+dan tidak dipungut biaya kepada siswa/i yang memiliki 
+pertanyaan tentang nutrisi makanan yang mereka konsumsi. 
+4) Pelatihan dan Edukasi: Melatih staf unit pelayanan tentang 
+prinsip-prinsip dasar gizi dan penanganan makanan yang aman. 
+5) Pengawasan Kualitas: Memastikan bahwa standar gizi dan 
+kualitas makanan terjaga sesuai dengan pedoman gizi yang 
+disetujui. 
+6) Kepatuhan Peraturan: Memastikan kepatuhan terhadap regulasi 
+pemerintah tentang labelisasi nutrisi dan aspek kesehatan 
+lainnya yang berlaku. 
+7) Monitoring dan evuasi terhadap kinerja dari karyawan khususnya 
+bagian persiapan, pengolahan, dan pemorsian. 
+8) Quality control terhadap makanan yang diproduksi setiap harinya 
+9) Bertanggung jawab dalam pengawasan dan pencatatan sample 
+makanan (safety food) setiap harinya. 
+d. Pengawas Pengadaan Bahan Pangan (Akuntan) 
+1) Berkoordinasi dengan kepala unit untuk membuat rencana 
+anggaran belanja setiap harinya. 
+2) Bertanggung jawab terhadap sistem oprasional laporan 
+pendistribusian (pawon dan pos). 
+3) Manajemen Operasional: Memastikan operasional harian 
+berjalan lancar, termasuk persediaan, pemesanan, dan 
+kebersihan. 
+4) Bertanggung jawab dalam pencatatan keuangan, termasuk 
+pemasukan dan pengeluaran. 
+5) Pengaturan Personel: Mengurus jadwal karyawan, pelatihan, 
+dan manajemen kinerja. 
+6) Membantu mencatat secara administrasi untuk kebutuhan 
+operasional setiap harinya. 
+7) Bertanggung jawab terhadap catatan sampah yang dihasilkan 
+setiap harinya, baik sampah organik dari unit pelayanan atau 
+sampah organik sisa dari sekolah. 
+8) Mencatat ketersediaan stok di unit pelayanan. 
+9) Membuat laporan keuangan pada setiap per 2 minggu, laporan 
+bulanan dan laporan tahunan. 
+e. Pengawas Pemeliharaan dan Penghantaran (Asisten Lapangan) 
+1) Sebagai pelaksana terdepan dalam menjalin hubungan dengan 
+pihak eksternal khususnya dengan pihak sekolah.  
+2) Memastikan proses produksi berjalan lancar tidak ada halangan 
+serta selesai sesuai waktu yang sudah ditentukan. 
+3) Memastikan ketersediaan bahan dan baku untuk produksi. 
+4) Bertanggung jawab terhadap update jumlah porsi yang diproduksi dan di distribusikan setiap harinya.
+***
+halaman 37
+ 
+5) Memastikan hubungan ke pihak sekolah berjalan dengan 
+harmonis dan pro aktif. 
+6) Monitoring dan evaluasi terhadap kinerja dari bagian packaging, 
+distribusi, petugas kebersihan dan pencuci alat makan. 
+7) Bertanggung jawab dalam mengatur pengeluaran operasional 
+selama kegiatan. (Bensin, gas, dan lainnya). 
+8) Bertanggung jawab terhadap Quality Control, pencatatan dan 
+penimbangan bahan baku yang masuk ke unit pelayanan. 
+f. 
+Persiapan Bahan Makanan 
+1) Memastikan ketersedian bahan baku. 
+2) Membersihkan, mengupas, memotong sayuran dan bumbu. 
+3) Menghitung dan mencatat kebutuhan baku, misal 1 kg wortel 
+buat berapa porsi. 
+4) Menghitung dan mencatat sampah dari sayuran yang digunakan. 
+5) Membersihkan lingkungan pekerjaan di sekitar ruangan. 
+6) Memastikan bahan baku yang digunakan higienis. 
+g. Pengolahan Bahan Makanan 
+1) Produksi Nasi. 
+a. Memastikan ketersediaan nasi . 
+b. Menghitung dan mencatat satu kali produksi nasi menjadi berapa 
+porsi. 
+c. Memastikan beras yang dimasak sudah dicuci dan higienis. 
+d. Memastikan ketersediaan stok beras. 
+e. Membersihkan alat produksi nasi dan lingkungan pekerjaan 
+sebelum ditinggalkan. 
+2) Produksi Sayur 
+a. Memastikan ketersediaan bahan baku rempah-rempah dan 
+sayuran. 
+b. Memastikan ketersediaan sayur ketika proses pemorsian. 
+c. Mencatat dan menghitung kesanggupan produksi satu wajan. 
+d. Mencatat dan menghitung setiap bumbu yang digunakan seperti 
+minyak, garam, gula, dan sejenisnya. 
+e. Membersihkan alat produksi sayuran dan lingkungan pekerjaan 
+sebelum ditinggalkan. 
+3) Produksi Lauk 
+a. Memastikan ketersediaan bahan baku rempah-rempah dan lauk. 
+b. Memastikan ketersediaan lauk ketika proses pemorsian. 
+c. Mencatat dan menghitung kesanggupan produksi satu wajan. 
+d. Mencatat dan menghitung setiap bumbu yang digunakan 
+(minyak, garam, gula, dll). 
+e. Melakukan pengecekan dan penghitungan terhadap bahan baku 
+lauk (ayam, ikan, daging, telur) yang dikirim oleh pemasok. 
+f. Membersihkan alat produksi lauk dan lingkungan pekerjaan 
+sebelum ditinggalkan. 
+h. Pemorsian 
+1) Memastikan ketersediaan dari tempat makan beserta tutupnya. 
+2) Memastikan ketersediaan makanan seperti susu, nasi, lauk, dan 
+buah. 
+3) Bertanggung jawab terhadap quality control dari buah (sortir dan 
+timbang ketika buah datang).
+
+***
+halaman 38
+
+4) Bertanggung jawab dan memastikan tempat makan terisi semua 
+(nasi, lauk, sayur, buah, dan susu). 
+5) Memastikan area kerja tersusun rapih, bersih, dan higienis. 
+6) Melakukan stok opname dari bahan baku seperti susu dan buah, 
+melakukan asset management alat makan beserta tutupnya. 
+7) Membersihkan alat peralatan pemorsian dan lingkungan 
+pekerjaan sebelum ditinggalkan. 
+i. 
+j. 
+Packing 
+1) Memastikan area lingkungan kerja rapih, bersih, dan higienis. 
+2) Bertanggung jawab dalam packing (disusun 10 tier) 
+menggunakan tali rapia. 
+3) Memastikan ketersediaan tali rapia setiap harinya. 
+4) Bertanggung jawab untuk memindahkan makanan dari ruang 
+packing ke ruangan distribusi yang sudah disusun 10 tier. 
+5) Memastikan makanan tidak ada yang tumpah. 
+6) Membersihkan alat peralatan packing dan lingkungan pekerjaan 
+sebelum ditinggalkan. 
+Distribusi 
+1) Memastikan kendaraan dalam keadaan bersih, rapi, dan 
+higienis. 
+2) Bertanggung jawab menaikkan dan mendistribusikan makanan. 
+3) Bertanggung jawab dan memastikan makanan selama proses 
+pendistribusian tidak ada yang tumpah atau rusak. 
+4) Memastikan setiap sekolah penerima manfaat mendapatkan 
+porsi makanan sesuai dengan jumlah yang sudah ditentukan 
+ditunjang dengan bukti yang konkret dan standar operasional 
+yang sudah ditentukan. 
+5) Bertanggung jawab mengambil alat makan yang kotor di sekolah 
+dan mendistribusikan ke tempat pencucian. 
+6) Bertanggung jawab membawa tempat makan yang bersih dari 
+tempat pencucian ke unit pelayanan. 
+7) Bertanggung jawab membawa, mengisi, mengamankan, dan 
+memberikan surat jalan kepada koordinator lapangan. 
+k. Petugas Kebersihan 
+1) Memastikan dan bertanggung jawab terhadap kebersihan di 
+semua area unit pelayanan. 
+2) Memastikan sampah dibuang pada tempatnya dan tempat 
+sampah dalam keadaan bersih ketika pulang. 
+3) Melakukan cleaning setiap bagian di unit pelayanan. 
+4) Memastikan dan bertanggung jawab dalam hal kebersihan alat 
+seperti kipas angin, freezer, dan safety shoes. 
+l. 
+Pencuci Alat Makan 
+1) Memastikan alat makan yang kotor datang sesuai dengan 
+jumlah porsi yang sudah ditentukan (tempat dan tutup). 
+2) Bertanggung jawab dalam memisahkan sampah nasi dan sayur 
+dari sekolah, selanjutnya ditimbang dan dicatat. 
+3) Membilas tempat makan dan tutup yang kotor dengan air 
+panas. 
+4) Mencuci tempat makan dan tutup yang kotor menggunakan 
+sabun cair, digosok dengan spon, dan dibilas dua kali menggunakan air bersih.
+
+***
+
+halaman 39 
+
+5) Memastikan tempat makan dan tutup yang telah dicuci dalam 
+keadaan bersih, rapi, diikat, dan higienis. 
+6) Memastikan tempat makan yang bersih diambil dan dibawa 
+kembali oleh driver ke unit pelayanan. 
+7) Memastikan sanitasi tempat pencucian alat makan dalam 
+keadaan bersih, tidak bau, tidak tersumbat, dan tidak 
+mencemari lingkungan sekitar. 
+4. Persyaratan perekrutan operasional SPPG 
+a. Persyaratan Administrasi. 
+1) Berdomisili dalam 1 kabupaten/kota yang sama dengan  SPPG. 
+2) Batas usia 18 – 50 tahun. 
+3) Surat lamaran kerja (Ketik/tulis tangan). 
+4) Daftar riwayat hidup (Ketik/tulis tangan). 
+5) FC KTP. 
+6) Pas foto 4 x 6 dengan latar belakang biru. 
+7) FC Ijasah terakhir dan Transkip nilai. 
+8) FC SIM A atau C. 
+9) FC sertifikat kursus yang pernah diikuti bila ada. 
+10) Surat Keterangan Catatan Kepolisian (SKCK). 
+11) Surat Keterangan Sehat. 
+12) Surat bebas narkoba. 
+13) Surat pengalaman kerja (bila sudah pernah bekerja). 
+b. Ketentuan tambahan bagi yang melamar jabatan Pengawas; 
+1) Tenaga pengawas produksi dan kualitas diutamakan lulusan ahli 
+gizi program  D3/D4/S1 dan atau memiliki pengalaman di bidang 
+tersebut minimal 1 tahun dan disertai dengan dokumen 
+pendukung. 
+2) Tenaga pengawas pengadaan bahan pangan diutamakan 
+lulusan akuntansi program D3/D4/S1 dan atau memiliki 
+pengalaman bekerja di bidang tersebut minimal 1 tahun dan 
+disertai dengan dokumen pendukung. 
+3) Tenaga pengawas pemeliharaan dan penghantaran diutamakan 
+laki-laki dan  terbuka bagi semua lulusan SMA/D3/D4/S1.  
+4) Bisa mengoperasikan komputer. 
+5) Perekrutan Akuntan,  Ahli Gizi dan Asisten lapangan dilakukan 
+oleh KASPPG. Dalam hal Akuntan, Ahli Gizi dan Asisten 
+Lapangan sudah disiapkan oleh Mitra, maka Ka SPPG wajib 
+melaksanakan verifikasi atas keabsahan dan kelengkapan 
+dokumen sesuai persyaratan administrasi yang telah ditentukan 
+diatas. Bila tidak memenuhi persyaratan, KASPPG mengganti 
+dengan calon lain yang memenuhi persyaratan. 
+6) Akuntan, ahli gizi dan asisten lapangan tunduk pada aturan yang 
+telah ditetapkan oleh BGN. 
+4.9.2 Belanja Bahan 
+Belanja bahan berdasarkan daftar menu yang telah disusun dan diajukan 
+melalui proposal. 
+1. Kepala SPPG dan pengurus Yayasan (penerima bantuan) 
+melaksanakan belanja bahan. 
+
+***
+
+
+halaman 40
+
+2. Belanja bahan dapat melalui Bumdes dan atau koperasi dan atau 
+supplier distributor dengan harga termurah dan kualitas bahan yang 
+baik. 
+3. Cara memilih bahan baku yang berkualitas baik sebagai berikut: 
+a. Daging berwarna merah dan segar serta tidak bau. 
+b. Ikan insangnya masih berwarna merah, mata jernih (tidak buram), 
+daging ikan ketika ditekan cepat kembali dan terasa kenyal, masih 
+segar dan tidak berbau busuk. 
+c. Ayam. Daging ayam masih segar, belum lama dipotong dan tidak 
+mengeluarkan bau busuk. 
+d. Telur. Telur berkualitas baik, upayakan langsung dari peternak 
+untuk menghindari penyimpanan telur terlalu lama. 
+e. Sayur. Kondisi sayur secara fisik terlihat segar dan tidak layu. 
+f. Buah. Kondisi buah harus segar, manis, bebas pestisida. 
+g. Susu. Susu tanpa berasa, tidak menggunakan tambahan gula 
+(hanya laktosa). 
+4. Bahan baku sebelum diterima harus dicek oleh bagian pengawas 
+bahan baku, baik kualitas dan kuantitas setiap itemnya. 
+5. Cara memotong daging, ayam dan ikan harus sesuai dengan gramasi. 
+6. Pastikan bahan baku sebelum dimasak dalam kondisi segar. 
+4.9.3 Operasional  
+1. Pengolahan bahan makan 
+a. Bahan makanan sebelum diolah harus dalam kondisi fresh/segar, 
+jumlah sesuai dengan penerima manfaat dan dilaksanakan 
+pencucian. 
+b. Daging, Ikan dan Ayam pemotongannya harus sesuai gramasi. 
+c. Pengolahan bahan makanan dilaksanakan oleh relawan SPPG 
+khususnya penjamah makanan dengan perlengkapan higienis. 
+d. Pengolahan bahan makanan dilakukan 4 sd 6 jam sebelum 
+pelaksanaan makan penerima manfaat sehingga pengolahan 
+makanan dilakukan secara dua tahap sesuai dengan: 
+1) Jam 08.00 pengantaran untuk Anak Balita, PAUD, TK/RA, SD kelas 1 sd kelas 3. 
+2) Jam 10.00 pengantaran untuk SD kelas 4 sd kelas 6, SMP, SMA, Ibu Hamil dan Menyusui. 
+e. Pengolahan makanan sesuai menu yang akan disajikan, perlu 
+adanya pelatihan bagi pelaksana/penjamah makanan untuk 
+memasak makanan dengan jumlah banyak (3.000-4.000 orang). 
+f. Pemilihan bahan makanan sesuai menu kearifan lokal di daerah 
+masing-masing. 
+g. Upayakan masakan tanpa kuah agar tidak cepat basi dan tidak 
+tumpah. 
+2. Penggunaan Listrik, Air, Internet dan Tenaga Kerja 
+a. Listrik. 
+1) Pemasangan listrik 13000 Kwh (sesuai kebutuhan). 
+2) Instalasi listrik sesuai standar keamanan. 
+3) Penggunaan listrik untuk alat masak di peralatan pendukung 
+sesuai kebutuhan (hemat listrik).
+
+***
+
+halaman 41
+4) Hindari pencurian arus listrik. 
+5) Tertib pembayaran listrik. 
+6) Pembayaran listrik dari biaya operasional. 
+7) Terdapat sumber listrik cadangan (genset). 
+8) Cegah kebakaran yang disebabkan korsleting listrik. 
+b. Air  
+1) Air untuk operasional SPPG berasal dari air tanah, PDAM atau 
+sumber mata air lainnya yang di cek laboratorium daerah Ph air 
+6.5-8.5. 
+2) Ciri-ciri air yang layak konsumsi seperti: tidak berbau, tidak 
+berwarna, tidak mengandung bakteri, kekeruhan maksimal 5 
+NTU (Nphelomtic Turbidity Unit). 
+3) Hemat air. 
+4) Uji laboratorium air dilakukan secara berkala satu tahun sekali. 
+c. Internet. 
+1) Internet sebagai sarana komunikasi SPPG dengan pusat, 
+pemantauan CCTV real time dan transaksi bank. 
+2) Penggunaan internet sesuai kebutuhan. 
+d. Gas. 
+1) Instalasi gas harus sesuai standar keamanan untuk mengindari 
+kebakaran karena kebocoran gas. 
+a. Letak gas station harus terpisah dengan ruang dapur. 
+b. Bahan pipa saluran gas sesuai standar keamanan. 
+c. Pengelasan pipa saluran gas dilakukan oleh wellder yang 
+mempunyai sertifikat. 
+2) Gunakan tabung gas 50 kg dan gas station terpusat untuk 
+kompor yang menggunakan kompor high pressure.  
+3) Hemat gas agar biaya operasional rendah. 
+4) Cara penggunaan gas yang baik dan benar (Lampiran 13). 
+e. Tenaga Kerja (Relawan). 
+1) Tenaga kerja direkrut oleh Yayasan/SPPG sebanyak 47 orang 
+disekitar wilayah/area dapur SPPG untuk menciptakan 
+lapangan kerja baru. 
+2) Tenaga kerja harus dilaksanakan training dan pembekalan 
+tentang tupoksi masing-masing, kebersihan, pengetahuan tata 
+boga, dan pengetahuan lain-lain sebelum SPPG operasional. 
+3) Tenaga kerja pada saat bekerja diberikan perlengkapan sesuai 
+kebutuhan untuk menjaga kebersihan makanan. 
+4) Perlu adanya rolling tupoksi secara berkala dalam rangka pemerataan beban kerja, menghindari kejenuhan dan menambah pengalaman kerja masing-masing bagian.  
+5) Tenaga kerja dibagi sesuai struktur organisasi SPPG.  
+6) Tenaga kerja diberikan honor sesuai dengan wilayah masingmasing dan sesuai beban kerja. 
+7) Tenaga kerja diberikan asuransi kecelakaan kerja (BPJS). 
+3. Jaminan kualitas dan kuantitas makanan 
+a. Jaminan Kualitas. 
+1) Makanan yang disajikan untuk program MBG harus memenuhi 
+standar kesehatan (higienis/foodgrade) dan standar gizi mulai 
+dari pemilihan bahan baku, pencucian (air), pengolahan, pemorsian, penyajian dan pengantaran.
+
+***
+halaman 42
+
+2) Makanan sebelum di distribusikan ke penerima manfaat harus 
+dilakukan pengambilan sampel sesuai SOP oleh petugas yang 
+bertugas. 
+3) Setiap hari harus menyiapkan food sample untuk di simpan di 
+lemari pendingin sebagai sample. 
+4) SPPG harus mempunyai sertifikat halal. 
+5) Menjaga kualitas makanan akan di bantu oleh instansi terkait 
+(BPOM dan DinKes) di wilayah masing-masing. 
+6) Kualitas makanan sebaiknya mengikuti ketentuan pemilihan 
+baku yang benar sebagai berikut: 
+a. Pemilihan bahan baku. 
+b. Air (pencucian). 
+c. Alat dapur dan alat masak (foodgrade). 
+d. Tenaga kerja saat pengolahan makanan dan pemorsian. 
+e. Mobil pengantaran (box tertutup). 
+f. Lingkungan SPPG (pencemaran limbah, pencemaran udara, 
+dll). 
+b. Kuantitas makanan harus memperhatikan: 
+1) Belanja bahan sesuai dengan jumlah penerima manfaat untuk 
+menghindari makanan lebih atau makanan kurang. 
+2) Penimbangan/gramasi untuk memperoleh porsi yang tepat 
+sesuai pengelompokan penerima manfaat. 
+3) Standar gizi dalam program MBG sebagai berikut:
+
+Tabel 4 Standar Gizi 
+<img width="807" height="384" alt="image" src="https://github.com/user-attachments/assets/7441372d-a1db-45ef-acc5-a5a9bdf2e183" />
+
+| No | Kelompok Sasaran         | Energi (kkal) | Protein (gr) | Lemak (gr) | Karbohidrat (gr) | Waktu Pemberian | Rujukan (% AKG) |
+|----|---------------------------|---------------|--------------|------------|------------------|------------------|------------------|
+| 1  | TK/PAUD/RA                | 328           | 25.0         | 23.7       | 20.9             | Makan pagi       | 20–25%           |
+| 2  | Siswa SD (kelas 1–3)      | 368.8         | 23.1         | 24.1       | 20.1             | Makan pagi       | 20–25%           |
+| 3  | Siswa SD (kelas 4–6)      | 531           | 33.1         | 30.9       | 31.0             | Makan siang      | 30–35%           |
+| 4  | Siswa SMP                 | 719           | 34.8         | 30.7       | 30.8             | Makan siang      | 30–35%           |
+| 5  | Siswa SMA                 | 762.5         | 36.4         | 31.0       | 30.4             | Makan siang      | 30–35%           |
+| 6  | Ibu Hamil                 | 818           | 40.4         | 32.1       | 31.9             | Makan siang      | 30–35%           |
+| 7  | Ibu Menyusui              | 818           | 52.9         | 32.2       | 30.8             | Makan siang      | 30–35%           |
+| 8  | Anak Balita               | 342           | 47.6         | 21.6       | 20.6             | Makan siang      | 20–35%           |
+
+***
+
+
+halaman 43
+
+4) Standar Makanan Ibu Hamil dan Ibu Menyusui 
+• Standar makanan ibu hamil dan menyusui untuk makan 
+siang 
+
+Gambar 12 Standar makanan ibu hamil dan menyusui 
+untuk makan siang 
+
+| Kelompok pangan | Satuan Penukar (SP) | Contoh bahan pangan | URT | Berat kotor (g) | Berat bersih (g) |
+|-----------------|---------------------|---------------------|-----|-----------------|------------------|
+| **Sumber karbohidrat** | 2.5 | Beras | 1 ¼ gelas | 125 | 125 |
+| | | Nasi | 25 sdm | 250 | 250 |
+| | | Kentang | 5 buah | 618 | 525 |
+| | | Mie kering | 2½ gelas | 125 | 125 |
+| | | Roti putih | 7 lembar | 175 | 175 |
+| | | Ubi | 2 ½ buah | 397 | 337.5 |
+| **Protein hewani** | 2 | Telur | 2 butir | 124 | 110 |
+| | | Daging ayam | 2 potong | 138 | 80 |
+| | | Daging sapi | 2 potong | 70 | 70 |
+| | | Ikan segar | 2 potong | 100 | 80 |
+| **Protein nabati** | 1 | Tempe | 1 potong | 50 | 50 |
+| | | Tahu | 2 potong | 110 | 110 |
+| | | Oncom | 2 potong | 40 | 40 |
+| **Sayur** | 1 | Wortel | 1 mangkok | 125 | 100 |
+| | | Kangkung | sayuran | 111 | 100 |
+| | | Bayam | tanpa kuah | 141 | 100 |
+| | | Kacang panjang | (100 gram) | 109 | 100 |
+| | | Labu siam | | 120.5 | 100 |
+| | | Kol | | 133 | 100 |
+| | | Timun | | 167 | 100 |
+| | | Sawi | | 115 | 100 |
+| **Buah** | 1 | Pisang | 1 buah | 67 | 50 |
+| | | Jeruk | 1 buah | 153 | 100 |
+| | | Semangka | 1 potong | 391 | 180 |
+| | | Melon | 1 potong | 327 | 190 |
+| | | Pepaya | 1 potong | 147 | 110 |
+| **Sumber lemak** | 2 | Minyak | 2 sdt | 10 | 10 |
+| | | Santan | 8 sdm | 80 | 80 |
+| | | Mentega | 2 sdt | 10 | 10 |
+
+5) Standar Makanan Balita 
+• Standar makanan balita untuk makan siang
+Gambar 13 Standar makanan balita untuk makan siang
+
+
+***
+halaman 45
+
+• Standar makanan siswa SD/MI sederajat kelas 4-6 untuk 
+makan siang
+
+Gambar 16 Standar makanan siswa SD/MI sederajat kelas 
+4-6 untuk makan siang 
+| Kelompok Pangan     | SP   | Contoh Bahan Pangan | URT               | Berat Kotor (g) | Berat Bersih (g) |
+|---------------------|------|----------------------|-------------------|------------------|------------------|
+| Sumber Karbohidrat  | 1    | Beras                | 1 sdm             | 75               | 75               |
+|                     |      | Nasi                 | 1 sendok makan    | 75               | 75               |
+|                     |      | Kentang              | 1 buah sedang     | 125              | 100              |
+|                     |      | Mie                  | 1 gelas           | 198.5            | 150              |
+|                     |      | Singkong             | 1 buah            | 198.5            | 150              |
+|                     |      | Roti                 | 1 potong          | 40               | 40               |
+| Protein Hewani      | 1    | Telur                | 1 butir           | 50               | 50               |
+|                     |      | Daging ayam          | 1 potong          | 65               | 45               |
+|                     |      | Daging sapi          | 1 potong          | 65               | 45               |
+|                     |      | Ikan                 | 1 potong          | 65               | 45               |
+| Protein Nabati      | 1    | Tempe                | 1 potong          | 50               | 50               |
+|                     |      | Tahu                 | 1 potong          | 50               | 50               |
+|                     |      | Oncom                | 1 potong          | 50               | 50               |
+| Sayur               | 1    | Wortel               | ½ mangkok         | 50               | 50               |
+|                     |      | Bayam                | ½ mangkok         | 50               | 50               |
+|                     |      | Kacang panjang       | ½ mangkok         | 50               | 50               |
+|                     |      | Sawi                 | ½ mangkok         | 50               | 50               |
+|                     |      | Kol                  | ½ mangkok         | 50               | 50               |
+|                     |      | Kangkung             | ½ mangkok         | 50               | 50               |
+| Buah                | 1    | Pisang               | 1 buah            | 100              | 100              |
+|                     |      | Jeruk                | 1 buah            | 100              | 100              |
+|                     |      | Semangka             | 1 potong          | 100              | 100              |
+|                     |      | Melon                | 1 potong          | 100              | 100              |
+|                     |      | Pepaya               | 1 potong          | 100              | 100              |
+|                     |      | Apel                 | 1 buah            | 100              | 100              |
+| Sumber Lemak        | 1    | Minyak               | 1 sdt             | 5                | 5                |
+|                     |      | Mentega              | 1 sdt             | 5                | 5                |
+|                     |      | Santan               | 1 sdt             | 5                | 5                |
+| Susu                | 0,625| Susu cair            | 1 gelas (200 ml)  | 200              | 200              |
+|                     |      | Susu bubuk           | 3 sdm             | 25               | 25               |
